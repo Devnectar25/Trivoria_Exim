@@ -1,0 +1,223 @@
+/* Reviews Section Layout & Typography */
+.reviews-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  align-items: stretch;
+  margin-top: 0;
+}
+
+/* Review Split Card */
+.review-split-card {
+  background-color: var(--color-bg-white, #FFFFFF);
+  border: 1px solid var(--color-border, #E5E7EB);
+  border-radius: var(--radius-8, 8px);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
+  overflow: hidden;
+  display: grid;
+  grid-template-columns: 60% 40%;
+  height: 100%;
+  margin: 0;
+  box-sizing: border-box;
+  transition:
+    transform var(--anim-duration-fast) var(--anim-ease),
+    box-shadow var(--anim-duration-fast) var(--anim-ease),
+    border-color var(--anim-duration-fast) var(--anim-ease);
+}
+
+.review-split-card:hover {
+  transform: translateY(var(--anim-hover-lift));
+  box-shadow: 0 12px 26px rgba(0, 0, 0, 0.08);
+  border-color: rgba(228, 100, 36, 0.32);
+}
+
+/* Left Panel: Content (approx 60%) */
+.review-card-content {
+  background-color: var(--color-bg-white, #FFFFFF);
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  text-align: center;
+  box-sizing: border-box;
+  height: 100%;
+}
+
+.review-card-top {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  width: 100%;
+}
+
+/* Optional Stars Row */
+.review-card-stars {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  margin-bottom: 14px;
+}
+
+.review-card-star-icon {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+}
+
+/* Review Text */
+.review-card-quote {
+  margin: 0 0 16px 0;
+  padding: 0;
+  border: none;
+}
+
+.review-card-text {
+  font-family: var(--font-body);
+  font-size: 15px;
+  line-height: 1.6;
+  color: #3C3C3C;
+  font-style: normal; /* not italic */
+  text-align: center;
+  margin: 0;
+}
+
+/* Attribution: Name & Company */
+.review-card-attribution {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  margin-top: 4px;
+}
+
+.review-card-name {
+  font-family: var(--font-heading);
+  font-size: 18px;
+  font-weight: 700;
+  color: #1B1B1B;
+  line-height: 1.3;
+  margin-bottom: 4px;
+  display: block;
+}
+
+.review-card-company {
+  font-family: var(--font-body);
+  font-size: 13px;
+  color: rgba(60, 60, 60, 0.8);
+  font-style: normal;
+  display: block;
+  line-height: 1.4;
+}
+
+/* Decorative Closing Quote Mark: Pinned at bottom center */
+.review-card-quote-mark {
+  font-family: var(--font-heading);
+  font-size: 56px;
+  line-height: 1;
+  color: var(--color-primary-orange, #E46424);
+  margin-top: 20px;
+  margin-bottom: 0;
+  user-select: none;
+  display: block;
+  text-align: center;
+  transition: transform var(--anim-duration-fast) var(--anim-ease), opacity var(--anim-duration-fast) var(--anim-ease);
+}
+
+.review-split-card:hover .review-card-quote-mark {
+  transform: scale(1.03) translateY(-2px);
+}
+
+/* Right Panel: Product Photo (approx 40%) */
+.review-card-media {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background-color: var(--color-bg-cream, #FAF6EF);
+}
+
+.review-card-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform var(--anim-duration-base) var(--anim-ease);
+}
+
+.review-split-card:hover .review-card-img {
+  transform: scale(var(--anim-hover-scale));
+}
+
+/* Responsive: 768px to 1023px: one card per row at full width, same split layout, max-width about 720px, centered */
+@media (min-width: 768px) and (max-width: 1023px) {
+  .reviews-grid {
+    grid-template-columns: 1fr;
+    max-width: 720px;
+    margin-left: auto;
+    margin-right: auto;
+    gap: 24px;
+  }
+
+  .review-split-card {
+    grid-template-columns: 60% 40%;
+    width: 100%;
+  }
+
+  .review-card-content {
+    padding: 28px;
+  }
+}
+
+/* Responsive: Below 768px: stack inside each card (photo on top 16:9, text below, quote mark bottom, 16px gap) */
+@media (max-width: 767px) {
+  .reviews-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+    margin-top: 12px;
+  }
+
+  .review-split-card {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: auto;
+  }
+
+  .review-card-media {
+    order: 1;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    height: auto;
+    flex-shrink: 0;
+  }
+
+  .review-card-content {
+    order: 2;
+    padding: 24px 20px 20px 20px;
+    height: auto;
+  }
+
+  .review-card-text {
+    font-size: 14px;
+  }
+
+  .review-card-quote-mark {
+    font-size: 48px;
+    margin-top: 16px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .review-split-card,
+  .review-card-img {
+    transition: none !important;
+  }
+
+  .review-split-card:hover,
+  .review-split-card:hover .review-card-img {
+    transform: none !important;
+  }
+}

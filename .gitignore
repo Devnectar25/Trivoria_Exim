@@ -1,0 +1,16 @@
+# Dependencies
+node_modules/
+
+# Production build
+dist/
+
+# Local environment & archives
+.env
+.env.local
+_archive/
+scratch/
+
+# Logs & OS artifacts
+*.log
+.DS_Store
+Thumbs.db

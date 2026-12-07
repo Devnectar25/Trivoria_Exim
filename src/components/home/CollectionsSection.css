@@ -1,0 +1,203 @@
+/* Collections Section Layout */
+.collections-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 28px;
+  align-items: center;
+  margin-top: 0;
+}
+
+/* Tablet: 58:42 side-by-side */
+@media (min-width: 768px) and (max-width: 1023px) {
+  .collections-grid {
+    grid-template-columns: minmax(0, 58fr) minmax(0, 42fr);
+    gap: 28px;
+    align-items: center;
+  }
+}
+
+/* Desktop: 68:32 side-by-side */
+@media (min-width: 1024px) {
+  .collections-grid {
+    grid-template-columns: minmax(0, 68fr) minmax(0, 32fr);
+    gap: 32px;
+    align-items: center;
+  }
+}
+
+/* Left Column: Image */
+.collections-image-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+}
+
+.collections-image-link {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border-radius: var(--radius-8);
+  overflow: hidden;
+  text-decoration: none;
+}
+
+.collections-image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  border-radius: var(--radius-8);
+  border: 1px solid var(--color-border);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+  transition: transform var(--anim-duration-base) var(--anim-ease);
+}
+
+.collections-image-link:hover .collections-image {
+  transform: scale(var(--anim-hover-scale));
+}
+
+/* Tablet specific image styling */
+@media (min-width: 768px) and (max-width: 1023px) {
+  .collections-image-wrapper {
+    height: 100%;
+  }
+
+  .collections-image {
+    height: 100%;
+    aspect-ratio: auto;
+  }
+}
+
+/* Desktop specific image styling */
+@media (min-width: 1024px) {
+  .collections-image-wrapper {
+    height: 100%;
+  }
+
+  .collections-image {
+    height: 100%;
+    aspect-ratio: auto;
+  }
+}
+
+/* Mobile specific image: full width with 4:3 aspect ratio */
+@media (max-width: 767px) {
+  .collections-image-wrapper {
+    width: 100%;
+    height: auto;
+  }
+
+  .collections-image {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    height: auto;
+  }
+}
+
+/* Right Column: Content wrapper vertically centered next to image */
+.collections-list-wrapper {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  height: 100%;
+}
+
+/* Bullet list: 2 equal columns using CSS multi-column */
+.collections-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 var(--space-block, 24px) 0;
+  column-count: 2;
+  column-gap: 16px;
+}
+
+@media (max-width: 640px) {
+  .collections-list {
+    column-count: 1;
+    column-gap: 0;
+    margin-bottom: 20px;
+  }
+}
+
+.collection-item {
+  break-inside: avoid;
+  margin-bottom: 12px;
+  display: block;
+}
+
+.collection-item:last-child {
+  margin-bottom: 0;
+}
+
+.collection-link {
+  display: flex;
+  align-items: flex-start;
+  width: 100%;
+  font-size: 15px;
+  line-height: 1.35;
+  font-weight: 500;
+  color: var(--color-heading);
+  text-decoration: none;
+  transition:
+    color var(--anim-duration-fast) var(--anim-ease),
+    transform var(--anim-duration-fast) var(--anim-ease);
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.collection-link:hover {
+  color: var(--color-primary-orange);
+  transform: translateX(3px);
+}
+
+.collection-link:active {
+  transform: translateX(2px) scale(0.99);
+}
+
+.collection-link .bullet-icon {
+  margin-top: 4px;
+  margin-right: 10px;
+  flex-shrink: 0;
+  transition:
+    transform var(--anim-duration-fast) var(--anim-ease),
+    background-color var(--anim-duration-fast) var(--anim-ease);
+}
+
+.collection-link:hover .bullet-icon {
+  transform: scale(1.03);
+  background-color: var(--color-primary-orange);
+}
+
+.collection-name {
+  display: inline;
+  flex: 1;
+  word-break: normal;
+  overflow-wrap: break-word;
+}
+
+/* View More Button */
+.collections-cta {
+  display: flex;
+  justify-content: flex-start;
+}
+
+.collections-btn {
+  min-height: 44px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .collections-image,
+  .collection-link,
+  .collection-link .bullet-icon {
+    transition: none !important;
+  }
+
+  .collections-image-link:hover .collections-image,
+  .collection-link:hover,
+  .collection-link:hover .bullet-icon {
+    transform: none !important;
+  }
+}

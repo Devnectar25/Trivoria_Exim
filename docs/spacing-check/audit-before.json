@@ -1,0 +1,1992 @@
+{
+  "home-1440px": {
+    "sectionData": [
+      {
+        "label": "header.site-header",
+        "paddingTop": "0px",
+        "paddingBottom": "0px",
+        "marginTop": "0px",
+        "marginBottom": "0px",
+        "minHeight": null,
+        "height": 89,
+        "headingGap": null
+      },
+      {
+        "label": "section.hero-section",
+        "paddingTop": "0px",
+        "paddingBottom": "0px",
+        "marginTop": "0px",
+        "marginBottom": "0px",
+        "minHeight": "500px",
+        "height": 500,
+        "headingGap": {
+          "tag": "H1",
+          "text": "Premium Indian Exporter of Woo",
+          "marginTop": "0px",
+          "marginBottom": "16px",
+          "distanceToNext": 16
+        }
+      },
+      {
+        "label": "section#about.section.section-white",
+        "paddingTop": "96px",
+        "paddingBottom": "96px",
+        "marginTop": "0px",
+        "marginBottom": "0px",
+        "minHeight": null,
+        "height": 728,
+        "headingGap": {
+          "tag": "H2",
+          "text": "About TRIVORIA EXIM",
+          "marginTop": "0px",
+          "marginBottom": "12px",
+          "distanceToNext": 12
+        }
+      },
+      {
+        "label": "section#collections.section.section-cream",
+        "paddingTop": "96px",
+        "paddingBottom": "96px",
+        "marginTop": "0px",
+        "marginBottom": "0px",
+        "minHeight": null,
+        "height": 775,
+        "headingGap": {
+          "tag": "H2",
+          "text": "Explore Our Collections",
+          "marginTop": "0px",
+          "marginBottom": "16px",
+          "distanceToNext": 16
+        }
+      },
+      {
+        "label": "section#tableware.section.section-white.tableware-section",
+        "paddingTop": "96px",
+        "paddingBottom": "96px",
+        "marginTop": "0px",
+        "marginBottom": "0px",
+        "minHeight": null,
+        "height": 1169,
+        "headingGap": {
+          "tag": "H2",
+          "text": "Wooden Tableware",
+          "marginTop": "0px",
+          "marginBottom": "26px",
+          "distanceToNext": null
+        }
+      },
+      {
+        "label": "section#reviews.section.section-cream",
+        "paddingTop": "96px",
+        "paddingBottom": "96px",
+        "marginTop": "0px",
+        "marginBottom": "0px",
+        "minHeight": null,
+        "height": 713,
+        "headingGap": {
+          "tag": "H2",
+          "text": "Reviews",
+          "marginTop": "0px",
+          "marginBottom": "16px",
+          "distanceToNext": 16
+        }
+      },
+      {
+        "label": "section.section.section-white.strip-section",
+        "paddingTop": "96px",
+        "paddingBottom": "96px",
+        "marginTop": "0px",
+        "marginBottom": "0px",
+        "minHeight": null,
+        "height": 432,
+        "headingGap": null
+      },
+      {
+        "label": "section.section.section-cream",
+        "paddingTop": "96px",
+        "paddingBottom": "96px",
+        "marginTop": "0px",
+        "marginBottom": "0px",
+        "minHeight": null,
+        "height": 660,
+        "headingGap": {
+          "tag": "H2",
+          "text": "Premium Wooden Kitchenware Col",
+          "marginTop": "0px",
+          "marginBottom": "6px",
+          "distanceToNext": 6
+        }
+      },
+      {
+        "label": "section.section.section-white",
+        "paddingTop": "96px",
+        "paddingBottom": "96px",
+        "marginTop": "0px",
+        "marginBottom": "0px",
+        "minHeight": null,
+        "height": 328,
+        "headingGap": {
+          "tag": "H2",
+          "text": "Countries We Serve",
+          "marginTop": "0px",
+          "marginBottom": "16px",
+          "distanceToNext": 16
+        }
+      },
+      {
+        "label": "section.section-location",
+        "paddingTop": "96px",
+        "paddingBottom": "96px",
+        "marginTop": "0px",
+        "marginBottom": "0px",
+        "minHeight": null,
+        "height": 513,
+        "headingGap": {
+          "tag": "H3",
+          "text": "Manraj Enclave",
+          "marginTop": "0px",
+          "marginBottom": "0px",
+          "distanceToNext": null
+        }
+      },
+      {
+        "label": "footer#contact.site-footer",
+        "paddingTop": "30px",
+        "paddingBottom": "10px",
+        "marginTop": "0px",
+        "marginBottom": "0px",
+        "minHeight": null,
+        "height": 283,
+        "headingGap": null
+      }
+    ],
+    "interGaps": [
+      {
+        "between": "header -> section",
+        "visibleDistance": 0,
+        "currentPaddingBottom": "0px",
+        "nextPaddingTop": "0px",
+        "currentMarginBottom": "0px",
+        "nextMarginTop": "0px",
+        "totalCombinedPadding": 0,
+        "totalCombinedMargin": 0
+      },
+      {
+        "between": "section -> section#about",
+        "visibleDistance": 0,
+        "currentPaddingBottom": "0px",
+        "nextPaddingTop": "96px",
+        "currentMarginBottom": "0px",
+        "nextMarginTop": "0px",
+        "totalCombinedPadding": 96,
+        "totalCombinedMargin": 0
+      },
+      {
+        "between": "section#about -> section#collections",
+        "visibleDistance": 0,
+        "currentPaddingBottom": "96px",
+        "nextPaddingTop": "96px",
+        "currentMarginBottom": "0px",
+        "nextMarginTop": "0px",
+        "totalCombinedPadding": 192,
+        "totalCombinedMargin": 0
+      },
+      {
+        "between": "section#collections -> section#tableware",
+        "visibleDistance": 0,
+        "currentPaddingBottom": "96px",
+        "nextPaddingTop": "96px",
+        "currentMarginBottom": "0px",
+        "nextMarginTop": "0px",
+        "totalCombinedPadding": 192,
+        "totalCombinedMargin": 0
+      },
+      {
+        "between": "section#tableware -> section#reviews",
+        "visibleDistance": 0,
+        "currentPaddingBottom": "96px",
+        "nextPaddingTop": "96px",
+        "currentMarginBottom": "0px",
+        "nextMarginTop": "0px",
+        "totalCombinedPadding": 192,
+        "totalCombinedMargin": 0
+      },
+      {
+        "between": "section#reviews -> section",
+        "visibleDistance": 0,
+        "currentPaddingBottom": "96px",
+        "nextPaddingTop": "96px",
+        "currentMarginBottom": "0px",
+        "nextMarginTop": "0px",
+        "totalCombinedPadding": 192,
+        "totalCombinedMargin": 0
+      },
+      {
+        "between": "section -> section",
+        "visibleDistance": 0,
+        "currentPaddingBottom": "96px",
+        "nextPaddingTop": "96px",
+        "currentMarginBottom": "0px",
+        "nextMarginTop": "0px",
+        "totalCombinedPadding": 192,
+        "totalCombinedMargin": 0
+      },
+      {
+        "between": "section -> section",
+        "visibleDistance": 0,
+        "currentPaddingBottom": "96px",
+        "nextPaddingTop": "96px",
+        "currentMarginBottom": "0px",
+        "nextMarginTop": "0px",
+        "totalCombinedPadding": 192,
+        "totalCombinedMargin": 0
+      },
+      {
+        "between": "section -> section",
+        "visibleDistance": 0,
+        "currentPaddingBottom": "96px",
+        "nextPaddingTop": "96px",
+        "currentMarginBottom": "0px",
+        "nextMarginTop": "0px",
+        "totalCombinedPadding": 192,
+        "totalCombinedMargin": 0
+      },
+      {
+        "between": "section -> footer#contact",
+        "visibleDistance": 0,
+        "currentPaddingBottom": "96px",
+        "nextPaddingTop": "30px",
+        "currentMarginBottom": "0px",
+        "nextMarginTop": "0px",
+        "totalCombinedPadding": 126,
+        "totalCombinedMargin": 0
+      }
+    ]
+  },
+  "about-us-1440px": {
+    "sectionData": [
+      {
+        "label": "header.site-header",
+        "paddingTop": "0px",
+        "paddingBottom": "0px",
+        "marginTop": "0px",
+        "marginBottom": "0px",
+        "minHeight": null,
+        "height": 89,
+        "headingGap": null
+      },
+      {
+        "label": "section.about-hero-section",
+        "paddingTop": "0px",
+        "paddingBottom": "0px",
+        "marginTop": "0px",
+        "marginBottom": "0px",
+        "minHeight": "440px",
+        "height": 440,
+        "headingGap": {
+          "tag": "H1",
+          "text": "TRIVORIA\nEXIM",
+          "marginTop": "0px",
+          "marginBottom": "0px",
+          "distanceToNext": null
+        }
+      },
+      {
+        "label": "section.section.section-white",
+        "paddingTop": "96px",
+        "paddingBottom": "96px",
+        "marginTop": "0px",
+        "marginBottom": "0px",
+        "minHeight": null,
+        "height": 636,
+        "headingGap": {
+          "tag": "H2",
+          "text": "About Trivoria Exim",
+          "marginTop": "0px",
+          "marginBottom": "24px",
+          "distanceToNext": 24
+        }
+      },
+      {
+        "label": "section.section.section-cream",
+        "paddingTop": "96px",
+        "paddingBottom": "96px",
+        "marginTop": "0px",
+        "marginBottom": "0px",
+        "minHeight": null,
+        "height": 1168,
+        "headingGap": {
+          "tag": "H2",
+          "text": "Meet Our Founders",
+          "marginTop": "0px",
+          "marginBottom": "24px",
+          "distanceToNext": 24
+        }
+      },
+      {
+        "label": "section.section.section-white",
+        "paddingTop": "96px",
+        "paddingBottom": "96px",
+        "marginTop": "0px",
+        "marginBottom": "0px",
+        "minHeight": null,
+        "height": 644,
+        "headingGap": {
+          "tag": "H2",
+          "text": "Why Choose Us",
+          "marginTop": "0px",
+          "marginBottom": "28px",
+          "distanceToNext": 28
+        }
+      },
+      {
+        "label": "section.section.section-cream",
+        "paddingTop": "96px",
+        "paddingBottom": "96px",
+        "marginTop": "0px",
+        "marginBottom": "0px",
+        "minHeight": null,
+        "height": 644,
+        "headingGap": {
+          "tag": "H2",
+          "text": "Our Vision",
+          "marginTop": "0px",
+          "marginBottom": "12px",
+          "distanceToNext": 12
+        }
+      },
+      {
+        "label": "section.section.section-white.certifications-section",
+        "paddingTop": "96px",
+        "paddingBottom": "96px",
+        "marginTop": "0px",
+        "marginBottom": "0px",
+        "minHeight": null,
+        "height": 416,
+        "headingGap": {
+          "tag": "H2",
+          "text": "Our Certifications",
+          "marginTop": "0px",
+          "marginBottom": "36px",
+          "distanceToNext": 36
+        }
+      },
+      {
+        "label": "section.section.section-cream.cta-band",
+        "paddingTop": "96px",
+        "paddingBottom": "96px",
+        "marginTop": "0px",
+        "marginBottom": "0px",
+        "minHeight": null,
+        "height": 344,
+        "headingGap": {
+          "tag": "H2",
+          "text": "Looking for a Trusted Export P",
+          "marginTop": "0px",
+          "marginBottom": "12px",
+          "distanceToNext": 12
+        }
+      },
+      {
+        "label": "footer#contact.site-footer",
+        "paddingTop": "30px",
+        "paddingBottom": "10px",
+        "marginTop": "0px",
+        "marginBottom": "0px",
+        "minHeight": null,
+        "height": 283,
+        "headingGap": null
+      }
+    ],
+    "interGaps": [
+      {
+        "between": "header -> section",
+        "visibleDistance": 0,
+        "currentPaddingBottom": "0px",
+        "nextPaddingTop": "0px",
+        "currentMarginBottom": "0px",
+        "nextMarginTop": "0px",
+        "totalCombinedPadding": 0,
+        "totalCombinedMargin": 0
+      },
+      {
+        "between": "section -> section",
+        "visibleDistance": 0,
+        "currentPaddingBottom": "0px",
+        "nextPaddingTop": "96px",
+        "currentMarginBottom": "0px",
+        "nextMarginTop": "0px",
+        "totalCombinedPadding": 96,
+        "totalCombinedMargin": 0
+      },
+      {
+        "between": "section -> section",
+        "visibleDistance": 0,
+        "currentPaddingBottom": "96px",
+        "nextPaddingTop": "96px",
+        "currentMarginBottom": "0px",
+        "nextMarginTop": "0px",
+        "totalCombinedPadding": 192,
+        "totalCombinedMargin": 0
+      },
+      {
+        "between": "section -> section",
+        "visibleDistance": 0,
+        "currentPaddingBottom": "96px",
+        "nextPaddingTop": "96px",
+        "currentMarginBottom": "0px",
+        "nextMarginTop": "0px",
+        "totalCombinedPadding": 192,
+        "totalCombinedMargin": 0
+      },
+      {
+        "between": "section -> section",
+        "visibleDistance": 0,
+        "currentPaddingBottom": "96px",
+        "nextPaddingTop": "96px",
+        "currentMarginBottom": "0px",
+        "nextMarginTop": "0px",
+        "totalCombinedPadding": 192,
+        "totalCombinedMargin": 0
+      },
+      {
+        "between": "section -> section",
+        "visibleDistance": 0,
+        "currentPaddingBottom": "96px",
+        "nextPaddingTop": "96px",
+        "currentMarginBottom": "0px",
+        "nextMarginTop": "0px",
+        "totalCombinedPadding": 192,
+        "totalCombinedMargin": 0
+      },
+      {
+        "between": "section -> section",
+        "visibleDistance": 0,
+        "currentPaddingBottom": "96px",
+        "nextPaddingTop": "96px",
+        "currentMarginBottom": "0px",
+        "nextMarginTop": "0px",
+        "totalCombinedPadding": 192,
+        "totalCombinedMargin": 0
+      },
+      {
+        "between": "section -> footer#contact",
+        "visibleDistance": 0,
+        "currentPaddingBottom": "96px",
+        "nextPaddingTop": "30px",
+        "currentMarginBottom": "0px",
+        "nextMarginTop": "0px",
+        "totalCombinedPadding": 126,
+        "totalCombinedMargin": 0
+      }
+    ]
+  },
+  "our-products-1440px": {
+    "sectionData": [],
+    "interGaps": []
+  },
+  "blog-1440px": {
+    "sectionData": [],
+    "interGaps": []
+  },
+  "blog-post-1-1440px": {
+    "sectionData": [
+      {
+        "label": "header.site-header",
+        "paddingTop": "0px",
+        "paddingBottom": "0px",
+        "marginTop": "0px",
+        "marginBottom": "0px",
+        "minHeight": null,
+        "height": 89,
+        "headingGap": null
+      },
+      {
+        "label": "header.article-header",
+        "paddingTop": "0px",
+        "paddingBottom": "0px",
+        "marginTop": "0px",
+        "marginBottom": "28px",
+        "minHeight": null,
+        "height": 212,
+        "headingGap": {
+          "tag": "H1",
+          "text": "A Festive Beginning: Trivoria ",
+          "marginTop": "0px",
+          "marginBottom": "16px",
+          "distanceToNext": 16
+        }
+      },
+      {
+        "label": "footer#contact.site-footer",
+        "paddingTop": "30px",
+        "paddingBottom": "10px",
+        "marginTop": "0px",
+        "marginBottom": "0px",
+        "minHeight": null,
+        "height": 283,
+        "headingGap": null
+      }
+    ],
+    "interGaps": [
+      {
+        "between": "header -> header",
+        "visibleDistance": 48,
+        "currentPaddingBottom": "0px",
+        "nextPaddingTop": "0px",
+        "currentMarginBottom": "0px",
+        "nextMarginTop": "0px",
+        "totalCombinedPadding": 0,
+        "totalCombinedMargin": 0
+      },
+      {
+        "between": "header -> footer#contact",
+        "visibleDistance": 14854,
+        "currentPaddingBottom": "0px",
+        "nextPaddingTop": "30px",
+        "currentMarginBottom": "28px",
+        "nextMarginTop": "0px",
+        "totalCombinedPadding": 30,
+        "totalCombinedMargin": 28
+      }
+    ]
+  },
+  "blog-post-2-1440px": {
+    "sectionData": [
+      {
+        "label": "header.site-header",
+        "paddingTop": "0px",
+        "paddingBottom": "0px",
+        "marginTop": "0px",
+        "marginBottom": "0px",
+        "minHeight": null,
+        "height": 89,
+        "headingGap": null
+      },
+      {
+        "label": "footer#contact.site-footer",
+        "paddingTop": "30px",
+        "paddingBottom": "10px",
+        "marginTop": "0px",
+        "marginBottom": "0px",
+        "minHeight": null,
+        "height": 283,
+        "headingGap": null
+      }
+    ],
+    "interGaps": [
+      {
+        "between": "header -> footer#contact",
+        "visibleDistance": 630,
+        "currentPaddingBottom": "0px",
+        "nextPaddingTop": "30px",
+        "currentMarginBottom": "0px",
+        "nextMarginTop": "0px",
+        "totalCombinedPadding": 30,
+        "totalCombinedMargin": 0
+      }
+    ]
+  },
+  "contact-1440px": {
+    "sectionData": [
+      {
+        "label": "header.site-header",
+        "paddingTop": "0px",
+        "paddingBottom": "0px",
+        "marginTop": "0px",
+        "marginBottom": "0px",
+        "minHeight": null,
+        "height": 89,
+        "headingGap": null
+      },
+      {
+        "label": "section.section.section-white",
+        "paddingTop": "96px",
+        "paddingBottom": "96px",
+        "marginTop": "0px",
+        "marginBottom": "0px",
+        "minHeight": null,
+        "height": 621,
+        "headingGap": {
+          "tag": "H1",
+          "text": "Contact",
+          "marginTop": "0px",
+          "marginBottom": "16px",
+          "distanceToNext": 16
+        }
+      },
+      {
+        "label": "section.section-location",
+        "paddingTop": "96px",
+        "paddingBottom": "96px",
+        "marginTop": "0px",
+        "marginBottom": "0px",
+        "minHeight": null,
+        "height": 513,
+        "headingGap": {
+          "tag": "H3",
+          "text": "Manraj Enclave",
+          "marginTop": "0px",
+          "marginBottom": "0px",
+          "distanceToNext": null
+        }
+      },
+      {
+        "label": "footer#contact.site-footer",
+        "paddingTop": "30px",
+        "paddingBottom": "10px",
+        "marginTop": "0px",
+        "marginBottom": "0px",
+        "minHeight": null,
+        "height": 283,
+        "headingGap": null
+      }
+    ],
+    "interGaps": [
+      {
+        "between": "header -> section",
+        "visibleDistance": 0,
+        "currentPaddingBottom": "0px",
+        "nextPaddingTop": "96px",
+        "currentMarginBottom": "0px",
+        "nextMarginTop": "0px",
+        "totalCombinedPadding": 96,
+        "totalCombinedMargin": 0
+      },
+      {
+        "between": "section -> section",
+        "visibleDistance": 0,
+        "currentPaddingBottom": "96px",
+        "nextPaddingTop": "96px",
+        "currentMarginBottom": "0px",
+        "nextMarginTop": "0px",
+        "totalCombinedPadding": 192,
+        "totalCombinedMargin": 0
+      },
+      {
+        "between": "section -> footer#contact",
+        "visibleDistance": 0,
+        "currentPaddingBottom": "96px",
+        "nextPaddingTop": "30px",
+        "currentMarginBottom": "0px",
+        "nextMarginTop": "0px",
+        "totalCombinedPadding": 126,
+        "totalCombinedMargin": 0
+      }
+    ]
+  },
+  "privacy-policy-1440px": {
+    "sectionData": [
+      {
+        "label": "header.site-header",
+        "paddingTop": "0px",
+        "paddingBottom": "0px",
+        "marginTop": "0px",
+        "marginBottom": "0px",
+        "minHeight": null,
+        "height": 89,
+        "headingGap": null
+      },
+      {
+        "label": "header.policy-header",
+        "paddingTop": "0px",
+        "paddingBottom": "0px",
+        "marginTop": "0px",
+        "marginBottom": "32px",
+        "minHeight": null,
+        "height": 72,
+        "headingGap": {
+          "tag": "H1",
+          "text": "Privacy Policy",
+          "marginTop": "0px",
+          "marginBottom": "14px",
+          "distanceToNext": 14
+        }
+      },
+      {
+        "label": "footer#contact.site-footer",
+        "paddingTop": "30px",
+        "paddingBottom": "10px",
+        "marginTop": "0px",
+        "marginBottom": "0px",
+        "minHeight": null,
+        "height": 283,
+        "headingGap": null
+      }
+    ],
+    "interGaps": [
+      {
+        "between": "header -> header",
+        "visibleDistance": 96,
+        "currentPaddingBottom": "0px",
+        "nextPaddingTop": "0px",
+        "currentMarginBottom": "0px",
+        "nextMarginTop": "0px",
+        "totalCombinedPadding": 0,
+        "totalCombinedMargin": 0
+      },
+      {
+        "between": "header -> footer#contact",
+        "visibleDistance": 1919,
+        "currentPaddingBottom": "0px",
+        "nextPaddingTop": "30px",
+        "currentMarginBottom": "32px",
+        "nextMarginTop": "0px",
+        "totalCombinedPadding": 30,
+        "totalCombinedMargin": 32
+      }
+    ]
+  },
+  "shipping-policy-1440px": {
+    "sectionData": [
+      {
+        "label": "header.site-header",
+        "paddingTop": "0px",
+        "paddingBottom": "0px",
+        "marginTop": "0px",
+        "marginBottom": "0px",
+        "minHeight": null,
+        "height": 89,
+        "headingGap": null
+      },
+      {
+        "label": "header.policy-header",
+        "paddingTop": "0px",
+        "paddingBottom": "0px",
+        "marginTop": "0px",
+        "marginBottom": "32px",
+        "minHeight": null,
+        "height": 72,
+        "headingGap": {
+          "tag": "H1",
+          "text": "Shipping Policy",
+          "marginTop": "0px",
+          "marginBottom": "14px",
+          "distanceToNext": 14
+        }
+      },
+      {
+        "label": "footer#contact.site-footer",
+        "paddingTop": "30px",
+        "paddingBottom": "10px",
+        "marginTop": "0px",
+        "marginBottom": "0px",
+        "minHeight": null,
+        "height": 283,
+        "headingGap": null
+      }
+    ],
+    "interGaps": [
+      {
+        "between": "header -> header",
+        "visibleDistance": 96,
+        "currentPaddingBottom": "0px",
+        "nextPaddingTop": "0px",
+        "currentMarginBottom": "0px",
+        "nextMarginTop": "0px",
+        "totalCombinedPadding": 0,
+        "totalCombinedMargin": 0
+      },
+      {
+        "between": "header -> footer#contact",
+        "visibleDistance": 1820,
+        "currentPaddingBottom": "0px",
+        "nextPaddingTop": "30px",
+        "currentMarginBottom": "32px",
+        "nextMarginTop": "0px",
+        "totalCombinedPadding": 30,
+        "totalCombinedMargin": 32
+      }
+    ]
+  },
+  "terms-and-conditions-1440px": {
+    "sectionData": [
+      {
+        "label": "header.site-header",
+        "paddingTop": "0px",
+        "paddingBottom": "0px",
+        "marginTop": "0px",
+        "marginBottom": "0px",
+        "minHeight": null,
+        "height": 89,
+        "headingGap": null
+      },
+      {
+        "label": "header.policy-header",
+        "paddingTop": "0px",
+        "paddingBottom": "0px",
+        "marginTop": "0px",
+        "marginBottom": "32px",
+        "minHeight": null,
+        "height": 72,
+        "headingGap": {
+          "tag": "H1",
+          "text": "Terms & Conditions",
+          "marginTop": "0px",
+          "marginBottom": "14px",
+          "distanceToNext": 14
+        }
+      },
+      {
+        "label": "footer#contact.site-footer",
+        "paddingTop": "30px",
+        "paddingBottom": "10px",
+        "marginTop": "0px",
+        "marginBottom": "0px",
+        "minHeight": null,
+        "height": 283,
+        "headingGap": null
+      }
+    ],
+    "interGaps": [
+      {
+        "between": "header -> header",
+        "visibleDistance": 96,
+        "currentPaddingBottom": "0px",
+        "nextPaddingTop": "0px",
+        "currentMarginBottom": "0px",
+        "nextMarginTop": "0px",
+        "totalCombinedPadding": 0,
+        "totalCombinedMargin": 0
+      },
+      {
+        "between": "header -> footer#contact",
+        "visibleDistance": 1768,
+        "currentPaddingBottom": "0px",
+        "nextPaddingTop": "30px",
+        "currentMarginBottom": "32px",
+        "nextMarginTop": "0px",
+        "totalCombinedPadding": 30,
+        "totalCombinedMargin": 32
+      }
+    ]
+  },
+  "404-1440px": {
+    "sectionData": [
+      {
+        "label": "header.site-header",
+        "paddingTop": "0px",
+        "paddingBottom": "0px",
+        "marginTop": "0px",
+        "marginBottom": "0px",
+        "minHeight": null,
+        "height": 89,
+        "headingGap": null
+      },
+      {
+        "label": "footer#contact.site-footer",
+        "paddingTop": "30px",
+        "paddingBottom": "10px",
+        "marginTop": "0px",
+        "marginBottom": "0px",
+        "minHeight": null,
+        "height": 283,
+        "headingGap": null
+      }
+    ],
+    "interGaps": [
+      {
+        "between": "header -> footer#contact",
+        "visibleDistance": 585,
+        "currentPaddingBottom": "0px",
+        "nextPaddingTop": "30px",
+        "currentMarginBottom": "0px",
+        "nextMarginTop": "0px",
+        "totalCombinedPadding": 30,
+        "totalCombinedMargin": 0
+      }
+    ]
+  },
+  "home-390px": {
+    "sectionData": [
+      {
+        "label": "header.site-header",
+        "paddingTop": "0px",
+        "paddingBottom": "0px",
+        "marginTop": "0px",
+        "marginBottom": "0px",
+        "minHeight": null,
+        "height": 73,
+        "headingGap": null
+      },
+      {
+        "label": "section.hero-section",
+        "paddingTop": "0px",
+        "paddingBottom": "0px",
+        "marginTop": "0px",
+        "marginBottom": "0px",
+        "minHeight": "460px",
+        "height": 526,
+        "headingGap": {
+          "tag": "H1",
+          "text": "Premium Indian Exporter of Woo",
+          "marginTop": "0px",
+          "marginBottom": "16px",
+          "distanceToNext": 16
+        }
+      },
+      {
+        "label": "section#about.section.section-white",
+        "paddingTop": "64px",
+        "paddingBottom": "64px",
+        "marginTop": "0px",
+        "marginBottom": "0px",
+        "minHeight": null,
+        "height": 1223,
+        "headingGap": {
+          "tag": "H2",
+          "text": "About TRIVORIA EXIM",
+          "marginTop": "0px",
+          "marginBottom": "12px",
+          "distanceToNext": 12
+        }
+      },
+      {
+        "label": "section#collections.section.section-cream",
+        "paddingTop": "64px",
+        "paddingBottom": "64px",
+        "marginTop": "0px",
+        "marginBottom": "0px",
+        "minHeight": null,
+        "height": 1162,
+        "headingGap": {
+          "tag": "H2",
+          "text": "Explore Our Collections",
+          "marginTop": "0px",
+          "marginBottom": "16px",
+          "distanceToNext": 16
+        }
+      },
+      {
+        "label": "section#tableware.section.section-white.tableware-section",
+        "paddingTop": "64px",
+        "paddingBottom": "64px",
+        "marginTop": "0px",
+        "marginBottom": "0px",
+        "minHeight": null,
+        "height": 559,
+        "headingGap": {
+          "tag": "H2",
+          "text": "Wooden Tableware",
+          "marginTop": "0px",
+          "marginBottom": "18px",
+          "distanceToNext": null
+        }
+      },
+      {
+        "label": "section#reviews.section.section-cream",
+        "paddingTop": "64px",
+        "paddingBottom": "64px",
+        "marginTop": "0px",
+        "marginBottom": "0px",
+        "minHeight": null,
+        "height": 1608,
+        "headingGap": {
+          "tag": "H2",
+          "text": "Reviews",
+          "marginTop": "0px",
+          "marginBottom": "16px",
+          "distanceToNext": 16
+        }
+      },
+      {
+        "label": "section.section.section-white.strip-section",
+        "paddingTop": "64px",
+        "paddingBottom": "64px",
+        "marginTop": "0px",
+        "marginBottom": "0px",
+        "minHeight": null,
+        "height": 880,
+        "headingGap": null
+      },
+      {
+        "label": "section.section.section-cream",
+        "paddingTop": "64px",
+        "paddingBottom": "64px",
+        "marginTop": "0px",
+        "marginBottom": "0px",
+        "minHeight": null,
+        "height": 952,
+        "headingGap": {
+          "tag": "H2",
+          "text": "Premium Wooden Kitchenware Col",
+          "marginTop": "0px",
+          "marginBottom": "6px",
+          "distanceToNext": 6
+        }
+      },
+      {
+        "label": "section.section.section-white",
+        "paddingTop": "64px",
+        "paddingBottom": "64px",
+        "marginTop": "0px",
+        "marginBottom": "0px",
+        "minHeight": null,
+        "height": 434,
+        "headingGap": {
+          "tag": "H2",
+          "text": "Countries We Serve",
+          "marginTop": "0px",
+          "marginBottom": "16px",
+          "distanceToNext": 16
+        }
+      },
+      {
+        "label": "section.section-location",
+        "paddingTop": "64px",
+        "paddingBottom": "64px",
+        "marginTop": "0px",
+        "marginBottom": "0px",
+        "minHeight": null,
+        "height": 409,
+        "headingGap": {
+          "tag": "H3",
+          "text": "Manraj Enclave",
+          "marginTop": "0px",
+          "marginBottom": "0px",
+          "distanceToNext": null
+        }
+      },
+      {
+        "label": "footer#contact.site-footer",
+        "paddingTop": "20px",
+        "paddingBottom": "8px",
+        "marginTop": "0px",
+        "marginBottom": "0px",
+        "minHeight": null,
+        "height": 551,
+        "headingGap": null
+      }
+    ],
+    "interGaps": [
+      {
+        "between": "header -> section",
+        "visibleDistance": 0,
+        "currentPaddingBottom": "0px",
+        "nextPaddingTop": "0px",
+        "currentMarginBottom": "0px",
+        "nextMarginTop": "0px",
+        "totalCombinedPadding": 0,
+        "totalCombinedMargin": 0
+      },
+      {
+        "between": "section -> section#about",
+        "visibleDistance": 0,
+        "currentPaddingBottom": "0px",
+        "nextPaddingTop": "64px",
+        "currentMarginBottom": "0px",
+        "nextMarginTop": "0px",
+        "totalCombinedPadding": 64,
+        "totalCombinedMargin": 0
+      },
+      {
+        "between": "section#about -> section#collections",
+        "visibleDistance": 0,
+        "currentPaddingBottom": "64px",
+        "nextPaddingTop": "64px",
+        "currentMarginBottom": "0px",
+        "nextMarginTop": "0px",
+        "totalCombinedPadding": 128,
+        "totalCombinedMargin": 0
+      },
+      {
+        "between": "section#collections -> section#tableware",
+        "visibleDistance": 0,
+        "currentPaddingBottom": "64px",
+        "nextPaddingTop": "64px",
+        "currentMarginBottom": "0px",
+        "nextMarginTop": "0px",
+        "totalCombinedPadding": 128,
+        "totalCombinedMargin": 0
+      },
+      {
+        "between": "section#tableware -> section#reviews",
+        "visibleDistance": 0,
+        "currentPaddingBottom": "64px",
+        "nextPaddingTop": "64px",
+        "currentMarginBottom": "0px",
+        "nextMarginTop": "0px",
+        "totalCombinedPadding": 128,
+        "totalCombinedMargin": 0
+      },
+      {
+        "between": "section#reviews -> section",
+        "visibleDistance": 0,
+        "currentPaddingBottom": "64px",
+        "nextPaddingTop": "64px",
+        "currentMarginBottom": "0px",
+        "nextMarginTop": "0px",
+        "totalCombinedPadding": 128,
+        "totalCombinedMargin": 0
+      },
+      {
+        "between": "section -> section",
+        "visibleDistance": 0,
+        "currentPaddingBottom": "64px",
+        "nextPaddingTop": "64px",
+        "currentMarginBottom": "0px",
+        "nextMarginTop": "0px",
+        "totalCombinedPadding": 128,
+        "totalCombinedMargin": 0
+      },
+      {
+        "between": "section -> section",
+        "visibleDistance": 0,
+        "currentPaddingBottom": "64px",
+        "nextPaddingTop": "64px",
+        "currentMarginBottom": "0px",
+        "nextMarginTop": "0px",
+        "totalCombinedPadding": 128,
+        "totalCombinedMargin": 0
+      },
+      {
+        "between": "section -> section",
+        "visibleDistance": 0,
+        "currentPaddingBottom": "64px",
+        "nextPaddingTop": "64px",
+        "currentMarginBottom": "0px",
+        "nextMarginTop": "0px",
+        "totalCombinedPadding": 128,
+        "totalCombinedMargin": 0
+      },
+      {
+        "between": "section -> footer#contact",
+        "visibleDistance": 0,
+        "currentPaddingBottom": "64px",
+        "nextPaddingTop": "20px",
+        "currentMarginBottom": "0px",
+        "nextMarginTop": "0px",
+        "totalCombinedPadding": 84,
+        "totalCombinedMargin": 0
+      }
+    ]
+  },
+  "about-us-390px": {
+    "sectionData": [
+      {
+        "label": "header.site-header",
+        "paddingTop": "0px",
+        "paddingBottom": "0px",
+        "marginTop": "0px",
+        "marginBottom": "0px",
+        "minHeight": null,
+        "height": 73,
+        "headingGap": null
+      },
+      {
+        "label": "section.about-hero-section",
+        "paddingTop": "0px",
+        "paddingBottom": "0px",
+        "marginTop": "0px",
+        "marginBottom": "0px",
+        "minHeight": "380px",
+        "height": 380,
+        "headingGap": {
+          "tag": "H1",
+          "text": "TRIVORIA\nEXIM",
+          "marginTop": "0px",
+          "marginBottom": "0px",
+          "distanceToNext": null
+        }
+      },
+      {
+        "label": "section.section.section-white",
+        "paddingTop": "64px",
+        "paddingBottom": "64px",
+        "marginTop": "0px",
+        "marginBottom": "0px",
+        "minHeight": null,
+        "height": 1019,
+        "headingGap": {
+          "tag": "H2",
+          "text": "About Trivoria Exim",
+          "marginTop": "0px",
+          "marginBottom": "24px",
+          "distanceToNext": 24
+        }
+      },
+      {
+        "label": "section.section.section-cream",
+        "paddingTop": "64px",
+        "paddingBottom": "64px",
+        "marginTop": "0px",
+        "marginBottom": "0px",
+        "minHeight": null,
+        "height": 2524,
+        "headingGap": {
+          "tag": "H2",
+          "text": "Meet Our Founders",
+          "marginTop": "0px",
+          "marginBottom": "24px",
+          "distanceToNext": 24
+        }
+      },
+      {
+        "label": "section.section.section-white",
+        "paddingTop": "64px",
+        "paddingBottom": "64px",
+        "marginTop": "0px",
+        "marginBottom": "0px",
+        "minHeight": null,
+        "height": 935,
+        "headingGap": {
+          "tag": "H2",
+          "text": "Why Choose Us",
+          "marginTop": "0px",
+          "marginBottom": "28px",
+          "distanceToNext": 28
+        }
+      },
+      {
+        "label": "section.section.section-cream",
+        "paddingTop": "64px",
+        "paddingBottom": "64px",
+        "marginTop": "0px",
+        "marginBottom": "0px",
+        "minHeight": null,
+        "height": 942,
+        "headingGap": {
+          "tag": "H2",
+          "text": "Our Vision",
+          "marginTop": "0px",
+          "marginBottom": "12px",
+          "distanceToNext": 12
+        }
+      },
+      {
+        "label": "section.section.section-white.certifications-section",
+        "paddingTop": "64px",
+        "paddingBottom": "64px",
+        "marginTop": "0px",
+        "marginBottom": "0px",
+        "minHeight": null,
+        "height": 672,
+        "headingGap": {
+          "tag": "H2",
+          "text": "Our Certifications",
+          "marginTop": "0px",
+          "marginBottom": "36px",
+          "distanceToNext": 36
+        }
+      },
+      {
+        "label": "section.section.section-cream.cta-band",
+        "paddingTop": "64px",
+        "paddingBottom": "64px",
+        "marginTop": "0px",
+        "marginBottom": "0px",
+        "minHeight": null,
+        "height": 337,
+        "headingGap": {
+          "tag": "H2",
+          "text": "Looking for a Trusted Export P",
+          "marginTop": "0px",
+          "marginBottom": "12px",
+          "distanceToNext": 12
+        }
+      },
+      {
+        "label": "footer#contact.site-footer",
+        "paddingTop": "20px",
+        "paddingBottom": "8px",
+        "marginTop": "0px",
+        "marginBottom": "0px",
+        "minHeight": null,
+        "height": 551,
+        "headingGap": null
+      }
+    ],
+    "interGaps": [
+      {
+        "between": "header -> section",
+        "visibleDistance": 0,
+        "currentPaddingBottom": "0px",
+        "nextPaddingTop": "0px",
+        "currentMarginBottom": "0px",
+        "nextMarginTop": "0px",
+        "totalCombinedPadding": 0,
+        "totalCombinedMargin": 0
+      },
+      {
+        "between": "section -> section",
+        "visibleDistance": 0,
+        "currentPaddingBottom": "0px",
+        "nextPaddingTop": "64px",
+        "currentMarginBottom": "0px",
+        "nextMarginTop": "0px",
+        "totalCombinedPadding": 64,
+        "totalCombinedMargin": 0
+      },
+      {
+        "between": "section -> section",
+        "visibleDistance": 0,
+        "currentPaddingBottom": "64px",
+        "nextPaddingTop": "64px",
+        "currentMarginBottom": "0px",
+        "nextMarginTop": "0px",
+        "totalCombinedPadding": 128,
+        "totalCombinedMargin": 0
+      },
+      {
+        "between": "section -> section",
+        "visibleDistance": 0,
+        "currentPaddingBottom": "64px",
+        "nextPaddingTop": "64px",
+        "currentMarginBottom": "0px",
+        "nextMarginTop": "0px",
+        "totalCombinedPadding": 128,
+        "totalCombinedMargin": 0
+      },
+      {
+        "between": "section -> section",
+        "visibleDistance": 0,
+        "currentPaddingBottom": "64px",
+        "nextPaddingTop": "64px",
+        "currentMarginBottom": "0px",
+        "nextMarginTop": "0px",
+        "totalCombinedPadding": 128,
+        "totalCombinedMargin": 0
+      },
+      {
+        "between": "section -> section",
+        "visibleDistance": 0,
+        "currentPaddingBottom": "64px",
+        "nextPaddingTop": "64px",
+        "currentMarginBottom": "0px",
+        "nextMarginTop": "0px",
+        "totalCombinedPadding": 128,
+        "totalCombinedMargin": 0
+      },
+      {
+        "between": "section -> section",
+        "visibleDistance": 0,
+        "currentPaddingBottom": "64px",
+        "nextPaddingTop": "64px",
+        "currentMarginBottom": "0px",
+        "nextMarginTop": "0px",
+        "totalCombinedPadding": 128,
+        "totalCombinedMargin": 0
+      },
+      {
+        "between": "section -> footer#contact",
+        "visibleDistance": 0,
+        "currentPaddingBottom": "64px",
+        "nextPaddingTop": "20px",
+        "currentMarginBottom": "0px",
+        "nextMarginTop": "0px",
+        "totalCombinedPadding": 84,
+        "totalCombinedMargin": 0
+      }
+    ]
+  },
+  "our-products-390px": {
+    "sectionData": [
+      {
+        "label": "header.site-header",
+        "paddingTop": "0px",
+        "paddingBottom": "0px",
+        "marginTop": "0px",
+        "marginBottom": "0px",
+        "minHeight": null,
+        "height": 73,
+        "headingGap": null
+      },
+      {
+        "label": "section.products-hero-section",
+        "paddingTop": "0px",
+        "paddingBottom": "0px",
+        "marginTop": "0px",
+        "marginBottom": "0px",
+        "minHeight": "400px",
+        "height": 400,
+        "headingGap": {
+          "tag": "H1",
+          "text": "Our Product Range",
+          "marginTop": "0px",
+          "marginBottom": "20px",
+          "distanceToNext": 20
+        }
+      },
+      {
+        "label": "section.section.section-white",
+        "paddingTop": "64px",
+        "paddingBottom": "64px",
+        "marginTop": "0px",
+        "marginBottom": "0px",
+        "minHeight": null,
+        "height": 13348,
+        "headingGap": {
+          "tag": "H2",
+          "text": "Explore Our Collections",
+          "marginTop": "0px",
+          "marginBottom": "0px",
+          "distanceToNext": null
+        }
+      },
+      {
+        "label": "section.section.section-cream",
+        "paddingTop": "64px",
+        "paddingBottom": "64px",
+        "marginTop": "0px",
+        "marginBottom": "0px",
+        "minHeight": null,
+        "height": 1119,
+        "headingGap": {
+          "tag": "H2",
+          "text": "Why Choose Our Wooden Products",
+          "marginTop": "0px",
+          "marginBottom": "24px",
+          "distanceToNext": 24
+        }
+      },
+      {
+        "label": "section.section.section-white",
+        "paddingTop": "64px",
+        "paddingBottom": "64px",
+        "marginTop": "0px",
+        "marginBottom": "0px",
+        "minHeight": null,
+        "height": 546,
+        "headingGap": {
+          "tag": "H2",
+          "text": "Products Gallery",
+          "marginTop": "0px",
+          "marginBottom": "0px",
+          "distanceToNext": null
+        }
+      },
+      {
+        "label": "footer#contact.site-footer",
+        "paddingTop": "20px",
+        "paddingBottom": "8px",
+        "marginTop": "0px",
+        "marginBottom": "0px",
+        "minHeight": null,
+        "height": 551,
+        "headingGap": null
+      }
+    ],
+    "interGaps": [
+      {
+        "between": "header -> section",
+        "visibleDistance": 0,
+        "currentPaddingBottom": "0px",
+        "nextPaddingTop": "0px",
+        "currentMarginBottom": "0px",
+        "nextMarginTop": "0px",
+        "totalCombinedPadding": 0,
+        "totalCombinedMargin": 0
+      },
+      {
+        "between": "section -> section",
+        "visibleDistance": 60,
+        "currentPaddingBottom": "0px",
+        "nextPaddingTop": "64px",
+        "currentMarginBottom": "0px",
+        "nextMarginTop": "0px",
+        "totalCombinedPadding": 64,
+        "totalCombinedMargin": 0
+      },
+      {
+        "between": "section -> section",
+        "visibleDistance": 0,
+        "currentPaddingBottom": "64px",
+        "nextPaddingTop": "64px",
+        "currentMarginBottom": "0px",
+        "nextMarginTop": "0px",
+        "totalCombinedPadding": 128,
+        "totalCombinedMargin": 0
+      },
+      {
+        "between": "section -> section",
+        "visibleDistance": 0,
+        "currentPaddingBottom": "64px",
+        "nextPaddingTop": "64px",
+        "currentMarginBottom": "0px",
+        "nextMarginTop": "0px",
+        "totalCombinedPadding": 128,
+        "totalCombinedMargin": 0
+      },
+      {
+        "between": "section -> footer#contact",
+        "visibleDistance": 0,
+        "currentPaddingBottom": "64px",
+        "nextPaddingTop": "20px",
+        "currentMarginBottom": "0px",
+        "nextMarginTop": "0px",
+        "totalCombinedPadding": 84,
+        "totalCombinedMargin": 0
+      }
+    ]
+  },
+  "blog-390px": {
+    "sectionData": [
+      {
+        "label": "header.site-header",
+        "paddingTop": "0px",
+        "paddingBottom": "0px",
+        "marginTop": "0px",
+        "marginBottom": "0px",
+        "minHeight": null,
+        "height": 73,
+        "headingGap": null
+      },
+      {
+        "label": "section.blog-section",
+        "paddingTop": "32px",
+        "paddingBottom": "48px",
+        "marginTop": "0px",
+        "marginBottom": "0px",
+        "minHeight": null,
+        "height": 1161,
+        "headingGap": {
+          "tag": "H2",
+          "text": "A Festive Beginning: Trivoria ",
+          "marginTop": "0px",
+          "marginBottom": "12px",
+          "distanceToNext": 12
+        }
+      },
+      {
+        "label": "footer#contact.site-footer",
+        "paddingTop": "20px",
+        "paddingBottom": "8px",
+        "marginTop": "0px",
+        "marginBottom": "0px",
+        "minHeight": null,
+        "height": 551,
+        "headingGap": null
+      }
+    ],
+    "interGaps": [
+      {
+        "between": "header -> section",
+        "visibleDistance": 0,
+        "currentPaddingBottom": "0px",
+        "nextPaddingTop": "32px",
+        "currentMarginBottom": "0px",
+        "nextMarginTop": "0px",
+        "totalCombinedPadding": 32,
+        "totalCombinedMargin": 0
+      },
+      {
+        "between": "section -> footer#contact",
+        "visibleDistance": 0,
+        "currentPaddingBottom": "48px",
+        "nextPaddingTop": "20px",
+        "currentMarginBottom": "0px",
+        "nextMarginTop": "0px",
+        "totalCombinedPadding": 68,
+        "totalCombinedMargin": 0
+      }
+    ]
+  },
+  "blog-post-1-390px": {
+    "sectionData": [
+      {
+        "label": "header.site-header",
+        "paddingTop": "0px",
+        "paddingBottom": "0px",
+        "marginTop": "0px",
+        "marginBottom": "0px",
+        "minHeight": null,
+        "height": 73,
+        "headingGap": null
+      },
+      {
+        "label": "header.article-header",
+        "paddingTop": "0px",
+        "paddingBottom": "0px",
+        "marginTop": "0px",
+        "marginBottom": "28px",
+        "minHeight": null,
+        "height": 149,
+        "headingGap": {
+          "tag": "H1",
+          "text": "A Festive Beginning: Trivoria ",
+          "marginTop": "0px",
+          "marginBottom": "16px",
+          "distanceToNext": 16
+        }
+      },
+      {
+        "label": "footer#contact.site-footer",
+        "paddingTop": "20px",
+        "paddingBottom": "8px",
+        "marginTop": "0px",
+        "marginBottom": "0px",
+        "minHeight": null,
+        "height": 551,
+        "headingGap": null
+      }
+    ],
+    "interGaps": [
+      {
+        "between": "header -> header",
+        "visibleDistance": 28,
+        "currentPaddingBottom": "0px",
+        "nextPaddingTop": "0px",
+        "currentMarginBottom": "0px",
+        "nextMarginTop": "0px",
+        "totalCombinedPadding": 0,
+        "totalCombinedMargin": 0
+      },
+      {
+        "between": "header -> footer#contact",
+        "visibleDistance": 16160,
+        "currentPaddingBottom": "0px",
+        "nextPaddingTop": "20px",
+        "currentMarginBottom": "28px",
+        "nextMarginTop": "0px",
+        "totalCombinedPadding": 20,
+        "totalCombinedMargin": 28
+      }
+    ]
+  },
+  "blog-post-2-390px": {
+    "sectionData": [
+      {
+        "label": "header.site-header",
+        "paddingTop": "0px",
+        "paddingBottom": "0px",
+        "marginTop": "0px",
+        "marginBottom": "0px",
+        "minHeight": null,
+        "height": 73,
+        "headingGap": null
+      },
+      {
+        "label": "footer#contact.site-footer",
+        "paddingTop": "20px",
+        "paddingBottom": "8px",
+        "marginTop": "0px",
+        "marginBottom": "0px",
+        "minHeight": null,
+        "height": 551,
+        "headingGap": null
+      }
+    ],
+    "interGaps": [
+      {
+        "between": "header -> footer#contact",
+        "visibleDistance": 591,
+        "currentPaddingBottom": "0px",
+        "nextPaddingTop": "20px",
+        "currentMarginBottom": "0px",
+        "nextMarginTop": "0px",
+        "totalCombinedPadding": 20,
+        "totalCombinedMargin": 0
+      }
+    ]
+  },
+  "contact-390px": {
+    "sectionData": [
+      {
+        "label": "header.site-header",
+        "paddingTop": "0px",
+        "paddingBottom": "0px",
+        "marginTop": "0px",
+        "marginBottom": "0px",
+        "minHeight": null,
+        "height": 73,
+        "headingGap": null
+      },
+      {
+        "label": "section.section.section-white",
+        "paddingTop": "64px",
+        "paddingBottom": "64px",
+        "marginTop": "0px",
+        "marginBottom": "0px",
+        "minHeight": null,
+        "height": 1013,
+        "headingGap": {
+          "tag": "H1",
+          "text": "Contact",
+          "marginTop": "0px",
+          "marginBottom": "16px",
+          "distanceToNext": 16
+        }
+      },
+      {
+        "label": "section.section-location",
+        "paddingTop": "64px",
+        "paddingBottom": "64px",
+        "marginTop": "0px",
+        "marginBottom": "0px",
+        "minHeight": null,
+        "height": 409,
+        "headingGap": {
+          "tag": "H3",
+          "text": "Manraj Enclave",
+          "marginTop": "0px",
+          "marginBottom": "0px",
+          "distanceToNext": null
+        }
+      },
+      {
+        "label": "footer#contact.site-footer",
+        "paddingTop": "20px",
+        "paddingBottom": "8px",
+        "marginTop": "0px",
+        "marginBottom": "0px",
+        "minHeight": null,
+        "height": 551,
+        "headingGap": null
+      }
+    ],
+    "interGaps": [
+      {
+        "between": "header -> section",
+        "visibleDistance": 0,
+        "currentPaddingBottom": "0px",
+        "nextPaddingTop": "64px",
+        "currentMarginBottom": "0px",
+        "nextMarginTop": "0px",
+        "totalCombinedPadding": 64,
+        "totalCombinedMargin": 0
+      },
+      {
+        "between": "section -> section",
+        "visibleDistance": 0,
+        "currentPaddingBottom": "64px",
+        "nextPaddingTop": "64px",
+        "currentMarginBottom": "0px",
+        "nextMarginTop": "0px",
+        "totalCombinedPadding": 128,
+        "totalCombinedMargin": 0
+      },
+      {
+        "between": "section -> footer#contact",
+        "visibleDistance": 0,
+        "currentPaddingBottom": "64px",
+        "nextPaddingTop": "20px",
+        "currentMarginBottom": "0px",
+        "nextMarginTop": "0px",
+        "totalCombinedPadding": 84,
+        "totalCombinedMargin": 0
+      }
+    ]
+  },
+  "privacy-policy-390px": {
+    "sectionData": [
+      {
+        "label": "header.site-header",
+        "paddingTop": "0px",
+        "paddingBottom": "0px",
+        "marginTop": "0px",
+        "marginBottom": "0px",
+        "minHeight": null,
+        "height": 73,
+        "headingGap": null
+      },
+      {
+        "label": "header.policy-header",
+        "paddingTop": "0px",
+        "paddingBottom": "0px",
+        "marginTop": "0px",
+        "marginBottom": "32px",
+        "minHeight": null,
+        "height": 57,
+        "headingGap": {
+          "tag": "H1",
+          "text": "Privacy Policy",
+          "marginTop": "0px",
+          "marginBottom": "14px",
+          "distanceToNext": 14
+        }
+      },
+      {
+        "label": "footer#contact.site-footer",
+        "paddingTop": "20px",
+        "paddingBottom": "8px",
+        "marginTop": "0px",
+        "marginBottom": "0px",
+        "minHeight": null,
+        "height": 551,
+        "headingGap": null
+      }
+    ],
+    "interGaps": [
+      {
+        "between": "header -> header",
+        "visibleDistance": 32,
+        "currentPaddingBottom": "0px",
+        "nextPaddingTop": "0px",
+        "currentMarginBottom": "0px",
+        "nextMarginTop": "0px",
+        "totalCombinedPadding": 0,
+        "totalCombinedMargin": 0
+      },
+      {
+        "between": "header -> footer#contact",
+        "visibleDistance": 2286,
+        "currentPaddingBottom": "0px",
+        "nextPaddingTop": "20px",
+        "currentMarginBottom": "32px",
+        "nextMarginTop": "0px",
+        "totalCombinedPadding": 20,
+        "totalCombinedMargin": 32
+      }
+    ]
+  },
+  "shipping-policy-390px": {
+    "sectionData": [
+      {
+        "label": "header.site-header",
+        "paddingTop": "0px",
+        "paddingBottom": "0px",
+        "marginTop": "0px",
+        "marginBottom": "0px",
+        "minHeight": null,
+        "height": 73,
+        "headingGap": null
+      },
+      {
+        "label": "header.policy-header",
+        "paddingTop": "0px",
+        "paddingBottom": "0px",
+        "marginTop": "0px",
+        "marginBottom": "32px",
+        "minHeight": null,
+        "height": 57,
+        "headingGap": {
+          "tag": "H1",
+          "text": "Shipping Policy",
+          "marginTop": "0px",
+          "marginBottom": "14px",
+          "distanceToNext": 14
+        }
+      },
+      {
+        "label": "footer#contact.site-footer",
+        "paddingTop": "20px",
+        "paddingBottom": "8px",
+        "marginTop": "0px",
+        "marginBottom": "0px",
+        "minHeight": null,
+        "height": 551,
+        "headingGap": null
+      }
+    ],
+    "interGaps": [
+      {
+        "between": "header -> header",
+        "visibleDistance": 32,
+        "currentPaddingBottom": "0px",
+        "nextPaddingTop": "0px",
+        "currentMarginBottom": "0px",
+        "nextMarginTop": "0px",
+        "totalCombinedPadding": 0,
+        "totalCombinedMargin": 0
+      },
+      {
+        "between": "header -> footer#contact",
+        "visibleDistance": 2025,
+        "currentPaddingBottom": "0px",
+        "nextPaddingTop": "20px",
+        "currentMarginBottom": "32px",
+        "nextMarginTop": "0px",
+        "totalCombinedPadding": 20,
+        "totalCombinedMargin": 32
+      }
+    ]
+  },
+  "terms-and-conditions-390px": {
+    "sectionData": [
+      {
+        "label": "header.site-header",
+        "paddingTop": "0px",
+        "paddingBottom": "0px",
+        "marginTop": "0px",
+        "marginBottom": "0px",
+        "minHeight": null,
+        "height": 73,
+        "headingGap": null
+      },
+      {
+        "label": "header.policy-header",
+        "paddingTop": "0px",
+        "paddingBottom": "0px",
+        "marginTop": "0px",
+        "marginBottom": "32px",
+        "minHeight": null,
+        "height": 57,
+        "headingGap": {
+          "tag": "H1",
+          "text": "Terms & Conditions",
+          "marginTop": "0px",
+          "marginBottom": "14px",
+          "distanceToNext": 14
+        }
+      },
+      {
+        "label": "footer#contact.site-footer",
+        "paddingTop": "20px",
+        "paddingBottom": "8px",
+        "marginTop": "0px",
+        "marginBottom": "0px",
+        "minHeight": null,
+        "height": 551,
+        "headingGap": null
+      }
+    ],
+    "interGaps": [
+      {
+        "between": "header -> header",
+        "visibleDistance": 32,
+        "currentPaddingBottom": "0px",
+        "nextPaddingTop": "0px",
+        "currentMarginBottom": "0px",
+        "nextMarginTop": "0px",
+        "totalCombinedPadding": 0,
+        "totalCombinedMargin": 0
+      },
+      {
+        "between": "header -> footer#contact",
+        "visibleDistance": 2002,
+        "currentPaddingBottom": "0px",
+        "nextPaddingTop": "20px",
+        "currentMarginBottom": "32px",
+        "nextMarginTop": "0px",
+        "totalCombinedPadding": 20,
+        "totalCombinedMargin": 32
+      }
+    ]
+  },
+  "404-390px": {
+    "sectionData": [
+      {
+        "label": "header.site-header",
+        "paddingTop": "0px",
+        "paddingBottom": "0px",
+        "marginTop": "0px",
+        "marginBottom": "0px",
+        "minHeight": null,
+        "height": 73,
+        "headingGap": null
+      },
+      {
+        "label": "footer#contact.site-footer",
+        "paddingTop": "20px",
+        "paddingBottom": "8px",
+        "marginTop": "0px",
+        "marginBottom": "0px",
+        "minHeight": null,
+        "height": 551,
+        "headingGap": null
+      }
+    ],
+    "interGaps": [
+      {
+        "between": "header -> footer#contact",
+        "visibleDistance": 549,
+        "currentPaddingBottom": "0px",
+        "nextPaddingTop": "20px",
+        "currentMarginBottom": "0px",
+        "nextMarginTop": "0px",
+        "totalCombinedPadding": 20,
+        "totalCombinedMargin": 0
+      }
+    ]
+  }
+}

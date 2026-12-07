@@ -1,0 +1,84 @@
+.not-found-page {
+  background-color: var(--color-bg-page, #F4FAEE);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-section, 64px) 0;
+}
+
+@media (max-width: 768px) {
+  .not-found-page {
+    padding: var(--space-section, 48px) 0;
+  }
+}
+
+@media (max-width: 640px) {
+  .not-found-page {
+    padding: var(--space-section, 40px) 0;
+  }
+}
+
+.not-found-container {
+  max-width: 640px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.not-found-badge {
+  display: inline-block;
+  padding: 6px 16px;
+  background-color: rgba(228, 100, 36, 0.1);
+  color: var(--color-primary-orange, #E46424);
+  font-family: var(--font-body, 'Inter', sans-serif);
+  font-weight: 700;
+  font-size: 0.85rem;
+  letter-spacing: 0.1em;
+  border-radius: var(--radius-full, 9999px);
+  margin-bottom: 20px;
+}
+
+.not-found-title {
+  font-family: var(--font-heading, 'Playfair Display', Georgia, serif);
+  font-size: clamp(2.2rem, 4vw, 3rem);
+  color: var(--color-heading, #1B1B1B);
+  margin-bottom: 16px;
+}
+
+.not-found-rule {
+  width: 56px;
+  height: 3px;
+  background-color: var(--color-leaf-green, #9CD83C);
+  border-radius: 2px;
+  margin-bottom: 24px;
+}
+
+.not-found-desc {
+  font-family: var(--font-body, 'Inter', sans-serif);
+  font-size: 1.1rem;
+  line-height: 1.7;
+  color: var(--color-body, #3C3C3C);
+  margin-bottom: 36px;
+}
+
+.not-found-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  justify-content: center;
+}
+
+@media (max-width: 600px) {
+  .not-found-page {
+    padding: 60px 16px;
+  }
+  .not-found-actions {
+    flex-direction: column;
+    width: 100%;
+  }
+  .not-found-actions .btn {
+    width: 100%;
+  }
+}
+

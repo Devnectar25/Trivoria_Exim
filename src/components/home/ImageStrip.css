@@ -1,0 +1,97 @@
+.strip-section {
+  padding-top: 16px;
+  padding-bottom: 16px;
+}
+
+.strip-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+
+@media (min-width: 640px) {
+  .strip-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (min-width: 992px) {
+  .strip-grid {
+    grid-template-columns: repeat(5, 1fr);
+  }
+}
+
+.strip-item-btn {
+  display: block;
+  overflow: hidden;
+  border-radius: var(--radius-8);
+  border: none;
+  padding: 0;
+  margin: 0;
+  background-color: var(--anim-skeleton-bg);
+  cursor: zoom-in;
+  position: relative;
+  transition:
+    transform var(--anim-duration-fast) var(--anim-ease),
+    box-shadow var(--anim-duration-fast) var(--anim-ease);
+}
+
+.strip-item-btn:hover {
+  transform: translateY(var(--anim-hover-lift));
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.strip-item-btn:active {
+  transform: translateY(0) scale(var(--anim-press-scale));
+}
+
+.strip-zoom-icon {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  width: 32px;
+  height: 32px;
+  background: rgba(0, 0, 0, 0.55);
+  color: #FFFFFF;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transform: scale(0.92);
+  transition:
+    opacity var(--anim-duration-fast) var(--anim-ease),
+    transform var(--anim-duration-fast) var(--anim-ease),
+    background-color var(--anim-duration-fast) var(--anim-ease);
+}
+
+.strip-item-btn:hover .strip-zoom-icon {
+  opacity: 1;
+  transform: scale(1);
+  background: var(--color-primary-orange);
+}
+
+.strip-img {
+  height: 240px;
+  width: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform var(--anim-duration-base) var(--anim-ease);
+}
+
+.strip-item-btn:hover .strip-img {
+  transform: scale(1.03);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .strip-item-btn,
+  .strip-zoom-icon,
+  .strip-img {
+    transition: none !important;
+  }
+
+  .strip-item-btn:hover,
+  .strip-item-btn:hover .strip-img {
+    transform: none !important;
+  }
+}

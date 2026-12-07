@@ -1,0 +1,222 @@
+/* ==========================================================================
+   Shared Motion Layer: Page Load, Scroll Reveal, Image Loading & Utilities
+   All animations animate only transform and opacity (200-500ms, ease-out).
+   ========================================================================== */
+
+/* 1. Native Smooth Scrolling */
+html.has-smooth-scroll {
+  scroll-behavior: smooth;
+  scroll-padding-top: 96px;
+}
+
+@media (max-width: 768px) {
+  html.has-smooth-scroll {
+    scroll-padding-top: 80px;
+  }
+}
+
+/* 2. Route Page Transition (light fade so sticky elements keep working) */
+@keyframes pageContentEnter {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.js-anim .route-transition-shell {
+  animation: pageContentEnter var(--anim-duration-fast) var(--anim-ease) both;
+}
+
+/* 3. Progressive Enhancement: Visible by default when JS animations are off */
+[data-reveal] {
+  opacity: 1;
+  transform: none;
+}
+
+/* 4. Base Scroll Reveal & Page Load States */
+.js-anim [data-reveal]:not(.is-in):not(.reveal-complete) {
+  opacity: 0;
+  transform: translateY(var(--anim-distance));
+}
+
+.js-anim [data-reveal="heading"]:not(.is-in):not(.reveal-complete),
+.js-anim [data-reveal="text"]:not(.is-in):not(.reveal-complete),
+.js-anim [data-reveal="hero"]:not(.is-in):not(.reveal-complete),
+.js-anim [data-reveal="image"]:not(.is-in):not(.reveal-complete),
+.js-anim [data-reveal="block"]:not(.is-in):not(.reveal-complete) {
+  opacity: 0;
+  transform: translateY(var(--anim-distance));
+}
+
+.js-anim [data-reveal="list-item"]:not(.is-in):not(.reveal-complete) {
+  opacity: 0;
+  transform: translateY(10px);
+}
+
+.js-anim [data-reveal="card"]:not(.is-in):not(.reveal-complete) {
+  opacity: 0;
+  transform: translateY(var(--anim-distance)) scale(0.985);
+}
+
+.js-anim [data-reveal="scale"]:not(.is-in):not(.reveal-complete) {
+  opacity: 0;
+  transform: translateY(10px) scale(0.97);
+}
+
+.js-anim [data-reveal="rule"]:not(.is-in):not(.reveal-complete) {
+  opacity: 0;
+  transform: scaleX(0);
+  transform-origin: left center;
+}
+
+.js-anim [data-reveal="rule"].not-found-rule:not(.is-in):not(.reveal-complete),
+.js-anim [data-reveal="rule"].about-hero-rule:not(.is-in):not(.reveal-complete) {
+  transform-origin: center center;
+}
+
+.js-anim [data-reveal].is-in:not(.reveal-complete) {
+  opacity: 1;
+  transform: none;
+  transition:
+    opacity var(--anim-duration-base) var(--anim-ease),
+    transform var(--anim-duration-base) var(--anim-ease);
+  transition-delay: var(--reveal-delay, 0ms);
+}
+
+.js-anim [data-reveal="card"].is-in:not(.reveal-complete),
+.js-anim [data-reveal="image"].is-in:not(.reveal-complete),
+.js-anim [data-reveal="block"].is-in:not(.reveal-complete) {
+  transition:
+    opacity var(--anim-duration-slow) var(--anim-ease),
+    transform var(--anim-duration-slow) var(--anim-ease);
+  transition-delay: var(--reveal-delay, 0ms);
+}
+
+/* Instant display for elements already scrolled past on load */
+.js-anim [data-reveal].is-in.is-instant {
+  opacity: 1 !important;
+  transform: none !important;
+  transition: none !important;
+  will-change: auto !important;
+}
+
+/* Review stars soft reveal inside revealed card */
+.js-anim .review-split-card[data-reveal]:not(.is-in):not(.reveal-complete) .review-card-star-icon {
+  opacity: 0;
+  transform: scale(0.9);
+}
+
+.js-anim .review-split-card[data-reveal].is-in:not(.reveal-complete) .review-card-star-icon {
+  opacity: 1;
+  transform: scale(1);
+  transition:
+    opacity var(--anim-duration-fast) var(--anim-ease),
+    transform var(--anim-duration-fast) var(--anim-ease);
+}
+
+.js-anim .review-split-card[data-reveal].is-in:not(.reveal-complete) .review-card-star-icon:nth-child(1) { transition-delay: calc(var(--reveal-delay, 0ms) + 60ms); }
+.js-anim .review-split-card[data-reveal].is-in:not(.reveal-complete) .review-card-star-icon:nth-child(2) { transition-delay: calc(var(--reveal-delay, 0ms) + 110ms); }
+.js-anim .review-split-card[data-reveal].is-in:not(.reveal-complete) .review-card-star-icon:nth-child(3) { transition-delay: calc(var(--reveal-delay, 0ms) + 160ms); }
+.js-anim .review-split-card[data-reveal].is-in:not(.reveal-complete) .review-card-star-icon:nth-child(4) { transition-delay: calc(var(--reveal-delay, 0ms) + 210ms); }
+.js-anim .review-split-card[data-reveal].is-in:not(.reveal-complete) .review-card-star-icon:nth-child(5) { transition-delay: calc(var(--reveal-delay, 0ms) + 260ms); }
+
+/* Prevent horizontal scrollbar during transitions */
+main > section {
+  overflow-x: clip;
+}
+
+/* 5. Reusable Image Fade-In & Simple Skeleton Surface */
+@keyframes mediaFadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.js-anim .smooth-img.is-img-loading {
+  opacity: 0 !important;
+}
+
+.js-anim .smooth-img.is-img-fade {
+  animation: mediaFadeIn var(--anim-duration-base) var(--anim-ease) both;
+}
+
+.media-skeleton-surface {
+  background-color: var(--anim-skeleton-bg);
+}
+
+/* Reusable animated underline link utility */
+.anim-underline-link {
+  position: relative;
+}
+
+.anim-underline-link::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -2px;
+  width: 100%;
+  height: 1.5px;
+  background-color: currentColor;
+  border-radius: var(--radius-full);
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: transform var(--anim-duration-fast) var(--anim-ease);
+  pointer-events: none;
+}
+
+.anim-underline-link:hover::after,
+.anim-underline-link:focus-visible::after {
+  transform: scaleX(1);
+}
+
+/* 6. Global Master Switch Off & Reduced Motion Support */
+html.no-animations,
+html.no-animations.has-smooth-scroll {
+  scroll-behavior: auto !important;
+}
+
+html.no-animations *,
+html.no-animations *::before,
+html.no-animations *::after {
+  animation: none !important;
+  transition: none !important;
+}
+
+html.no-animations [data-reveal],
+html.no-animations .smooth-img {
+  opacity: 1 !important;
+  transform: none !important;
+  will-change: auto !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html,
+  html.has-smooth-scroll {
+    scroll-behavior: auto !important;
+  }
+
+  .js-anim .route-transition-shell {
+    animation: none !important;
+  }
+
+  .js-anim [data-reveal],
+  .js-anim [data-reveal]:not(.is-in),
+  .js-anim [data-reveal].is-in,
+  .js-anim [data-reveal="hero"],
+  .js-anim [data-reveal="hero"]:not(.is-in),
+  .js-anim [data-reveal="hero"].is-in,
+  .js-anim .review-card-star-icon,
+  .js-anim .smooth-img,
+  .anim-underline-link::after {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+    animation: none !important;
+    will-change: auto !important;
+  }
+}

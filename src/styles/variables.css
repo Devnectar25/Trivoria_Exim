@@ -1,0 +1,61 @@
+:root {
+  --color-primary-orange: #E46424;
+  --color-primary-orange-hover: #C9531A;
+  --color-leaf-green: #9CD83C;
+  --color-heading: #1B1B1B;
+  --color-body: #3C3C3C;
+  --color-bg-white: #FFFFFF;
+  --color-bg-cream: #EAF4DE;
+
+  /* Light green page theme */
+  --color-bg-page: #F4FAEE;
+  --color-bg-page-alt: #E7F2DA;
+  --color-footer-bg: #1F3A26;
+  --color-border: #E5E7EB;
+
+  --font-heading: 'Playfair Display', Georgia, serif;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+
+  --radius-8: 8px;
+  --radius-16: 16px;
+  --radius-full: 9999px;
+
+  /* Centralized Animation Settings (200-500ms, ease-out, transform & opacity) */
+  --anim-duration-fast: 220ms;
+  --anim-duration-base: 320ms;
+  --anim-duration-slow: 420ms;
+  --anim-ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --anim-distance: 14px;
+  --anim-stagger: 65ms;
+  --anim-hover-lift: -3px;
+  --anim-hover-scale: 1.02;
+  --anim-press-scale: 0.98;
+  --anim-skeleton-bg: #E1EDD3;
+
+  --transition-fast: var(--anim-duration-fast) var(--anim-ease);
+  --transition-normal: var(--anim-duration-base) var(--anim-ease);
+  --transition-fade: var(--anim-duration-slow) var(--anim-ease);
+
+  /* Spacing Scale */
+  --space-section: 64px;
+  --space-section-half: calc(var(--space-section) / 2);
+  --space-heading: 32px;
+  --space-block: 24px;
+  --space-gap: 24px;
+}
+
+@media (max-width: 1024px) {
+  :root {
+    --space-section: 48px;
+    --space-heading: 28px;
+  }
+}
+
+@media (max-width: 640px) {
+  :root {
+    --space-section: 40px;
+    --space-heading: 24px;
+    --space-block: 20px;
+    --space-gap: 16px;
+  }
+}
