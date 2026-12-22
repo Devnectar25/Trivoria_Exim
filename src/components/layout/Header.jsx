@@ -46,11 +46,14 @@ export default function Header() {
 
   const navItems = [
     { label: content.navigation.home, to: '/', end: true },
-    { label: content.navigation.products, to: '/our-products' },
-    { label: content.navigation.about, to: '/about-us' },
-    { label: content.navigation.blog, to: '/blog' },
-    { label: content.navigation.contact, to: '/contact' },
+    // Placeholder links: only the home page is live for now
+    { label: content.navigation.products, to: '#' },
+    { label: content.navigation.about, to: '#' },
+    { label: content.navigation.blog, to: '#' },
+    { label: content.navigation.contact, to: '#' },
   ];
+
+  const preventNav = (e) => e.preventDefault();
 
   return (
     <header className={`site-header ${isScrolled ? 'site-header--scrolled' : ''}`}>
@@ -82,16 +85,22 @@ export default function Header() {
 
         {/* Desktop Navigation */}
         <nav className="desktop-nav" aria-label="Main Navigation">
-          {navItems.map((item) => (
-            <NavLink
-              key={item.to}
-              to={item.to}
-              end={item.end}
-              className={({ isActive }) => (isActive ? 'nav-link active' : 'nav-link')}
-            >
-              {item.label}
-            </NavLink>
-          ))}
+          {navItems.map((item) =>
+            item.to === '#' ? (
+              <a key={item.label} href="#" className="nav-link" onClick={preventNav}>
+                {item.label}
+              </a>
+            ) : (
+              <NavLink
+                key={item.label}
+                to={item.to}
+                end={item.end}
+                className={({ isActive }) => (isActive ? 'nav-link active' : 'nav-link')}
+              >
+                {item.label}
+              </NavLink>
+            )
+          )}
         </nav>
 
         {/* Header Action Button & Mobile Toggle */}
@@ -125,18 +134,33 @@ export default function Header() {
         aria-label="Mobile Navigation"
       >
         <nav className="mobile-nav">
-          {navItems.map((item) => (
-            <NavLink
-              key={item.to}
-              to={item.to}
-              end={item.end}
-              tabIndex={menuOpen ? 0 : -1}
-              className={({ isActive }) => (isActive ? 'mobile-link active' : 'mobile-link')}
-              onClick={closeMenu}
-            >
-              {item.label}
-            </NavLink>
-          ))}
+          {navItems.map((item) =>
+            item.to === '#' ? (
+              <a
+                key={item.label}
+                href="#"
+                tabIndex={menuOpen ? 0 : -1}
+                className="mobile-link"
+                onClick={(e) => {
+                  preventNav(e);
+                  closeMenu();
+                }}
+              >
+                {item.label}
+              </a>
+            ) : (
+              <NavLink
+                key={item.label}
+                to={item.to}
+                end={item.end}
+                tabIndex={menuOpen ? 0 : -1}
+                className={({ isActive }) => (isActive ? 'mobile-link active' : 'mobile-link')}
+                onClick={closeMenu}
+              >
+                {item.label}
+              </NavLink>
+            )
+          )}
           <Link
             to="/contact"
             tabIndex={menuOpen ? 0 : -1}
