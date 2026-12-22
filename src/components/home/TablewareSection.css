@@ -484,20 +484,19 @@
 }
 
 /* 7. Accessibility / Reduced Motion */
-@media (prefers-reduced-motion: reduce) {
-  .tableware-backdrop-img {
-    transition: none !important;
-  }
-  .tableware-slide-img {
-    transition: none !important;
-  }
-  .carousel-arrow,
-  .carousel-dot::before,
-  .tableware-zoom-badge,
-  .tableware-slide-caption,
-  .tableware-btn {
-    transition: none !important;
-    animation: none !important;
-    transform: none !important;
-  }
+/* Reduced motion: applied only when html.reduce-motion is set (see src/config/animations.js) */
+html.reduce-motion .tableware-backdrop-img {
+  transition: none !important;
+}
+html.reduce-motion .tableware-slide-img {
+  transition: none !important;
+}
+html.reduce-motion .carousel-arrow,
+html.reduce-motion .carousel-dot::before,
+html.reduce-motion .tableware-zoom-badge,
+html.reduce-motion .tableware-slide-caption,
+html.reduce-motion .tableware-btn {
+  transition: none !important;
+  animation: none !important;
+  transform: none !important;
 }

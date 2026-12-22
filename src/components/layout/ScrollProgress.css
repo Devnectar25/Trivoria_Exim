@@ -14,8 +14,7 @@
   transition: opacity 0.25s ease;
 }
 
-@media (prefers-reduced-motion: reduce) {
-  .scroll-progress-bar {
-    display: none !important;
-  }
+/* Reduced motion: applied only when html.reduce-motion is set (see src/config/animations.js) */
+html.reduce-motion .scroll-progress-bar {
+  display: none !important;
 }

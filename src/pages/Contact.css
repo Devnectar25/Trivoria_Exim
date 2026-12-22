@@ -437,28 +437,27 @@
   }
 }
 
-@media (prefers-reduced-motion: reduce) {
-  .contact-card,
-  .contact-card::before,
-  .contact-copy-btn,
-  .form-input,
-  .form-textarea,
-  .submit-inquiry-btn .btn-arrow-icon,
-  .form-reset-btn {
-    transition: none !important;
-  }
+/* Reduced motion: applied only when html.reduce-motion is set (see src/config/animations.js) */
+html.reduce-motion .contact-card,
+html.reduce-motion .contact-card::before,
+html.reduce-motion .contact-copy-btn,
+html.reduce-motion .form-input,
+html.reduce-motion .form-textarea,
+html.reduce-motion .submit-inquiry-btn .btn-arrow-icon,
+html.reduce-motion .form-reset-btn {
+  transition: none !important;
+}
 
-  .contact-card:hover,
-  .contact-card:focus-within,
-  .contact-copy-btn:active,
-  .submit-inquiry-btn:hover .btn-arrow-icon {
-    transform: none !important;
-  }
+html.reduce-motion .contact-card:hover,
+html.reduce-motion .contact-card:focus-within,
+html.reduce-motion .contact-copy-btn:active,
+html.reduce-motion .submit-inquiry-btn:hover .btn-arrow-icon {
+  transform: none !important;
+}
 
-  .form-feedback,
-  .form-feedback-check .check-circle,
-  .form-feedback-check .check-tick {
-    animation: none !important;
-    stroke-dashoffset: 0 !important;
-  }
+html.reduce-motion .form-feedback,
+html.reduce-motion .form-feedback-check .check-circle,
+html.reduce-motion .form-feedback-check .check-tick {
+  animation: none !important;
+  stroke-dashoffset: 0 !important;
 }

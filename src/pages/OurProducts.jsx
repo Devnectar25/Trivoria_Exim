@@ -1,7 +1,7 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { content } from '@/data/content.js';
-import { SCROLL_ANIMATIONS_ENABLED } from '@/config/animations.js';
+import { SCROLL_ANIMATIONS_ENABLED, REDUCED_MOTION_QUERY } from '@/config/animations.js';
 import Lightbox from '@/components/common/Lightbox.jsx';
 import SmoothImage from '@/components/common/SmoothImage.jsx';
 import './OurProducts.css';
@@ -61,7 +61,7 @@ function CollectionCardMedia({ col, isFirstInView }) {
   const [hasError, setHasError] = useState(false);
   const [prefersReducedMotion, setPrefersReducedMotion] = useState(() => {
     if (typeof window !== 'undefined' && window.matchMedia) {
-      return window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      return window.matchMedia(REDUCED_MOTION_QUERY).matches;
     }
     return false;
   });
@@ -74,7 +74,7 @@ function CollectionCardMedia({ col, isFirstInView }) {
   // Watch prefers-reduced-motion
   useEffect(() => {
     if (typeof window === 'undefined' || !window.matchMedia) return;
-    const mediaQuery = window.matchMedia('(prefers-reduced-motion: reduce)');
+    const mediaQuery = window.matchMedia(REDUCED_MOTION_QUERY);
     const handleChange = (e) => setPrefersReducedMotion(e.matches);
     mediaQuery.addEventListener('change', handleChange);
     return () => mediaQuery.removeEventListener('change', handleChange);
@@ -225,7 +225,7 @@ export default function OurProducts() {
           const prefersReduced =
             typeof window !== 'undefined' &&
             window.matchMedia &&
-            window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+            window.matchMedia(REDUCED_MOTION_QUERY).matches;
           targetElement.scrollIntoView({
             behavior: SCROLL_ANIMATIONS_ENABLED && !prefersReduced ? 'smooth' : 'auto',
           });
@@ -299,7 +299,7 @@ export default function OurProducts() {
       const prefersReduced =
         typeof window !== 'undefined' &&
         window.matchMedia &&
-        window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        window.matchMedia(REDUCED_MOTION_QUERY).matches;
       const targetLeft = activePill.offsetLeft - navEl.clientWidth / 2 + activePill.clientWidth / 2;
       navEl.scrollTo({
         left: Math.max(0, targetLeft),

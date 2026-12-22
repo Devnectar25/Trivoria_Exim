@@ -67,16 +67,15 @@
   color: var(--color-primary-orange);
 }
 
-@media (prefers-reduced-motion: reduce) {
-  .country-card,
-  .country-flag-box,
-  .country-flag-img {
-    transition: none !important;
-  }
+/* Reduced motion: applied only when html.reduce-motion is set (see src/config/animations.js) */
+html.reduce-motion .country-card,
+html.reduce-motion .country-flag-box,
+html.reduce-motion .country-flag-img {
+  transition: none !important;
+}
 
-  .country-card:hover,
-  .country-card:hover .country-flag-img {
-    transform: none !important;
-  }
+html.reduce-motion .country-card:hover,
+html.reduce-motion .country-card:hover .country-flag-img {
+  transform: none !important;
 }
 

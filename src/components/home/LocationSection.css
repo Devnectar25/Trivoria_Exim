@@ -116,16 +116,15 @@
   transform: translateY(-1px) scale(1.03);
 }
 
-@media (prefers-reduced-motion: reduce) {
-  .location-card-btn,
-  .location-icon {
-    transition: none !important;
-  }
+/* Reduced motion: applied only when html.reduce-motion is set (see src/config/animations.js) */
+html.reduce-motion .location-card-btn,
+html.reduce-motion .location-icon {
+  transition: none !important;
+}
 
-  .location-card-btn:hover,
-  .location-card-btn:active,
-  .location-card-btn:hover .location-icon {
-    transform: none !important;
-  }
+html.reduce-motion .location-card-btn:hover,
+html.reduce-motion .location-card-btn:active,
+html.reduce-motion .location-card-btn:hover .location-icon {
+  transform: none !important;
 }
 

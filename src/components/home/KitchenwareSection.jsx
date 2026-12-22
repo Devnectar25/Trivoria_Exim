@@ -4,6 +4,7 @@ import { content } from '@/data/content.js';
 import SmoothImage from '@/components/common/SmoothImage.jsx';
 import './KitchenwareSection.css';
 
+import { REDUCED_MOTION_QUERY } from '@/config/animations.js';
 export default function KitchenwareSection() {
   const videoRef = useRef(null);
   const [hasError, setHasError] = useState(false);
@@ -17,7 +18,7 @@ export default function KitchenwareSection() {
   // Check prefers-reduced-motion
   useEffect(() => {
     if (typeof window === 'undefined' || !window.matchMedia) return;
-    const mediaQuery = window.matchMedia('(prefers-reduced-motion: reduce)');
+    const mediaQuery = window.matchMedia(REDUCED_MOTION_QUERY);
     setPrefersReducedMotion(mediaQuery.matches);
 
     const handler = (e) => setPrefersReducedMotion(e.matches);
@@ -129,9 +130,9 @@ export default function KitchenwareSection() {
           ))}
 
           <div className="kitchenware-cta">
-            <Link to="/our-products" className="btn btn-primary">
+            <a href="#" className="btn btn-primary" onClick={(e) => e.preventDefault()}>
               {content.kitchenware.button}
-            </Link>
+            </a>
           </div>
         </div>
       </div>

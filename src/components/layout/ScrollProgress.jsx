@@ -1,6 +1,6 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { useLocation } from 'react-router-dom';
-import { SCROLL_ANIMATIONS_ENABLED, SCROLL_PROGRESS_ENABLED } from '@/config/animations.js';
+import { SCROLL_ANIMATIONS_ENABLED, SCROLL_PROGRESS_ENABLED, REDUCED_MOTION_QUERY } from '@/config/animations.js';
 import './ScrollProgress.css';
 
 /**
@@ -18,7 +18,7 @@ export default function ScrollProgress() {
       return;
     }
 
-    const mediaQuery = window.matchMedia ? window.matchMedia('(prefers-reduced-motion: reduce)') : null;
+    const mediaQuery = window.matchMedia ? window.matchMedia(REDUCED_MOTION_QUERY) : null;
     if (mediaQuery && mediaQuery.matches) {
       setEnabled(false);
       return;

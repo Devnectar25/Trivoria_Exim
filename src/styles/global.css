@@ -57,7 +57,7 @@
 /* Layout Containers & Alternating Sections */
 .container {
   width: 100%;
-  max-width: 1200px;
+  max-width: 1240px;
   margin-left: auto;
   margin-right: auto;
   padding-left: 40px;
@@ -156,14 +156,13 @@
   display: inline-block;
 }
 
-@media (prefers-reduced-motion: reduce) {
-  .btn,
-  .btn:hover,
-  .btn:active {
-    transition: none !important;
-    transform: none !important;
-    box-shadow: none !important;
-  }
+/* Reduced motion: applied only when html.reduce-motion is set (see src/config/animations.js) */
+html.reduce-motion .btn,
+html.reduce-motion .btn:hover,
+html.reduce-motion .btn:active {
+  transition: none !important;
+  transform: none !important;
+  box-shadow: none !important;
 }
 
 .bullet-icon {

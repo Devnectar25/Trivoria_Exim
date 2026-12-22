@@ -1,3 +1,5 @@
+import { REDUCED_MOTION_QUERY } from '@/config/animations.js';
+
 /**
  * TRIVORIA EXIM Helper Utilities
  */
@@ -62,6 +64,6 @@ export function scrollToTopIfHome() {
   const { pathname, hash } = window.location;
   if (pathname !== '/' || hash) return;
   const prefersReduced =
-    window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    window.matchMedia && window.matchMedia(REDUCED_MOTION_QUERY).matches;
   window.scrollTo({ top: 0, left: 0, behavior: prefersReduced ? 'auto' : 'smooth' });
 }

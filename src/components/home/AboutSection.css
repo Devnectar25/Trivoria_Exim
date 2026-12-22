@@ -114,15 +114,14 @@
   transform: scale(1.03);
 }
 
-@media (prefers-reduced-motion: reduce) {
-  .about-image,
-  .feature-item .bullet-icon {
-    transition: none !important;
-  }
+/* Reduced motion: applied only when html.reduce-motion is set (see src/config/animations.js) */
+html.reduce-motion .about-image,
+html.reduce-motion .feature-item .bullet-icon {
+  transition: none !important;
+}
 
-  .about-image-frame:hover .about-image,
-  .feature-item:hover .bullet-icon {
-    transform: none !important;
-  }
+html.reduce-motion .about-image-frame:hover .about-image,
+html.reduce-motion .feature-item:hover .bullet-icon {
+  transform: none !important;
 }
 

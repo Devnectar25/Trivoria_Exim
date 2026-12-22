@@ -1,6 +1,6 @@
 import { useLayoutEffect } from 'react';
 import { useLocation } from 'react-router-dom';
-import { ANIMATION_CONFIG, SCROLL_ANIMATIONS_ENABLED } from '@/config/animations.js';
+import { ANIMATION_CONFIG, SCROLL_ANIMATIONS_ENABLED, REDUCED_MOTION_QUERY } from '@/config/animations.js';
 
 /**
  * Validates if an element should be excluded from scroll reveal tagging.
@@ -89,7 +89,7 @@ export function useScrollReveal() {
 
     const prefersReducedMotion =
       window.matchMedia &&
-      window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      window.matchMedia(REDUCED_MOTION_QUERY).matches;
 
     if (prefersReducedMotion || typeof IntersectionObserver === 'undefined') {
       root.classList.remove('js-anim', 'has-smooth-scroll');

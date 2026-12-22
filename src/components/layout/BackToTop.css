@@ -82,15 +82,14 @@
   }
 }
 
-@media (prefers-reduced-motion: reduce) {
-  .back-to-top-btn,
-  .back-to-top-progress,
-  .back-to-top-arrow {
-    transition: none !important;
-  }
+/* Reduced motion: applied only when html.reduce-motion is set (see src/config/animations.js) */
+html.reduce-motion .back-to-top-btn,
+html.reduce-motion .back-to-top-progress,
+html.reduce-motion .back-to-top-arrow {
+  transition: none !important;
+}
 
-  .back-to-top-btn:hover,
-  .back-to-top-btn:hover .back-to-top-arrow {
-    transform: none !important;
-  }
+html.reduce-motion .back-to-top-btn:hover,
+html.reduce-motion .back-to-top-btn:hover .back-to-top-arrow {
+  transform: none !important;
 }

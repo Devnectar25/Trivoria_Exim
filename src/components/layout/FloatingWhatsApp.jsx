@@ -1,6 +1,5 @@
 import React, { useState, useRef, useEffect } from 'react';
-import { content } from '@/data/content.js';
-import { SCROLL_ANIMATIONS_ENABLED } from '@/config/animations.js';
+import { SCROLL_ANIMATIONS_ENABLED, REDUCED_MOTION_QUERY } from '@/config/animations.js';
 import './FloatingWhatsApp.css';
 
 export default function FloatingWhatsApp() {
@@ -32,7 +31,7 @@ export default function FloatingWhatsApp() {
     const prefersReducedMotion =
       typeof window !== 'undefined' &&
       window.matchMedia &&
-      window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      window.matchMedia(REDUCED_MOTION_QUERY).matches;
     if (!SCROLL_ANIMATIONS_ENABLED || prefersReducedMotion) {
       setIsOpen(false);
       return;
@@ -55,7 +54,7 @@ export default function FloatingWhatsApp() {
     const prefersReducedMotion =
       typeof window !== 'undefined' &&
       window.matchMedia &&
-      window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      window.matchMedia(REDUCED_MOTION_QUERY).matches;
     messagesEndRef.current?.scrollIntoView({
       behavior: SCROLL_ANIMATIONS_ENABLED && !prefersReducedMotion ? 'smooth' : 'auto',
     });
@@ -280,9 +279,8 @@ export default function FloatingWhatsApp() {
         {/* Official WhatsApp Button */}
         <div className="floating-btn-wrapper">
           <a
-            href={content.contact.whatsappUrl}
-            target="_blank"
-            rel="noopener noreferrer"
+            href="#"
+            onClick={(e) => e.preventDefault()}
             className="floating-btn whatsapp-btn"
             aria-label="Chat on WhatsApp"
           >

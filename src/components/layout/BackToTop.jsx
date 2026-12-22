@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from 'react';
-import { SCROLL_ANIMATIONS_ENABLED } from '@/config/animations.js';
+import { SCROLL_ANIMATIONS_ENABLED, REDUCED_MOTION_QUERY } from '@/config/animations.js';
 import './BackToTop.css';
 
 const RADIUS = 19;
@@ -49,7 +49,7 @@ export default function BackToTop() {
     const prefersReducedMotion =
       typeof window !== 'undefined' &&
       window.matchMedia &&
-      window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      window.matchMedia(REDUCED_MOTION_QUERY).matches;
 
     window.scrollTo({
       top: 0,

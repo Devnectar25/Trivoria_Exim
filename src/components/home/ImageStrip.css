@@ -83,15 +83,14 @@
   transform: scale(1.03);
 }
 
-@media (prefers-reduced-motion: reduce) {
-  .strip-item-btn,
-  .strip-zoom-icon,
-  .strip-img {
-    transition: none !important;
-  }
+/* Reduced motion: applied only when html.reduce-motion is set (see src/config/animations.js) */
+html.reduce-motion .strip-item-btn,
+html.reduce-motion .strip-zoom-icon,
+html.reduce-motion .strip-img {
+  transition: none !important;
+}
 
-  .strip-item-btn:hover,
-  .strip-item-btn:hover .strip-img {
-    transform: none !important;
-  }
+html.reduce-motion .strip-item-btn:hover,
+html.reduce-motion .strip-item-btn:hover .strip-img {
+  transform: none !important;
 }

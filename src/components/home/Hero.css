@@ -539,65 +539,64 @@
   }
 }
 
-@media (prefers-reduced-motion: reduce) {
-  .hero-slide-video,
-  .hero-slide-video.active {
-    display: none !important;
-    animation: none !important;
-    transition: none !important;
-  }
+/* Reduced motion: applied only when html.reduce-motion is set (see src/config/animations.js) */
+html.reduce-motion .hero-slide-video,
+html.reduce-motion .hero-slide-video.active {
+  display: none !important;
+  animation: none !important;
+  transition: none !important;
+}
 
-  .hero-slide-img,
-  .hero-slide-img.active,
-  .hero-showcase-img,
-  .hero-showcase-img.active {
-    animation: none !important;
-    transition: none !important;
-    transform: none !important;
-  }
+html.reduce-motion .hero-slide-img,
+html.reduce-motion .hero-slide-img.active,
+html.reduce-motion .hero-showcase-img,
+html.reduce-motion .hero-showcase-img.active {
+  animation: none !important;
+  transition: none !important;
+  transform: none !important;
+}
 
-  .hero-eyebrow,
-  .hero-headline,
-  .hero-subtext,
-  .hero-cta-group,
-  .hero-trust-strip,
-  .hero-showcase,
-  .hero-scroll-cue {
-    animation: none !important;
-    opacity: 1 !important;
-    transform: none !important;
-  }
+html.reduce-motion .hero-eyebrow,
+html.reduce-motion .hero-headline,
+html.reduce-motion .hero-subtext,
+html.reduce-motion .hero-cta-group,
+html.reduce-motion .hero-trust-strip,
+html.reduce-motion .hero-showcase,
+html.reduce-motion .hero-scroll-cue {
+  animation: none !important;
+  opacity: 1 !important;
+  transform: none !important;
+}
 
-  .hero-scroll-cue {
-    transform: translateX(-50%) !important;
-  }
+html.reduce-motion .hero-scroll-cue {
+  transform: translateX(-50%) !important;
+}
 
-  .hero-btn,
-  .hero-btn-arrow,
-  .hero-btn-secondary,
-  .hero-showcase-card,
-  .hero-showcase-dot::after,
-  .hero-scroll-cue,
-  .hero-scroll-cue-icon {
-    transition: none !important;
-  }
+html.reduce-motion .hero-btn,
+html.reduce-motion .hero-btn-arrow,
+html.reduce-motion .hero-btn-secondary,
+html.reduce-motion .hero-showcase-card,
+html.reduce-motion .hero-showcase-dot::after,
+html.reduce-motion .hero-scroll-cue,
+html.reduce-motion .hero-scroll-cue-icon {
+  transition: none !important;
+}
 
-  .hero-btn:hover,
-  .hero-btn:active,
-  .hero-btn:hover .hero-btn-arrow,
-  .hero-btn-secondary:hover,
-  .hero-btn-secondary:active,
-  .hero-showcase-card:hover,
-  .hero-showcase-dot:hover::after,
-  .hero-showcase-dot.is-active::after,
-  .hero-scroll-cue:hover,
-  .hero-scroll-cue:active,
-  .hero-scroll-cue:hover .hero-scroll-cue-icon {
-    transform: none !important;
-  }
+html.reduce-motion .hero-btn:hover,
+html.reduce-motion .hero-btn:active,
+html.reduce-motion .hero-btn:hover .hero-btn-arrow,
+html.reduce-motion .hero-btn-secondary:hover,
+html.reduce-motion .hero-btn-secondary:active,
+html.reduce-motion .hero-showcase-card:hover,
+html.reduce-motion .hero-showcase-dot:hover::after,
+html.reduce-motion .hero-showcase-dot.is-active::after,
+html.reduce-motion .hero-scroll-cue:hover,
+html.reduce-motion .hero-scroll-cue:active,
+html.reduce-motion .hero-scroll-cue:hover .hero-scroll-cue-icon {
+  transform: none !important;
+}
 
-  .hero-scroll-cue:hover,
-  .hero-scroll-cue:active {
-    transform: translateX(-50%) !important;
-  }
+html.reduce-motion .hero-scroll-cue:hover,
+html.reduce-motion .hero-scroll-cue:active {
+  transform: translateX(-50%) !important;
 }

@@ -294,33 +294,32 @@
   color: #FFFFFF;
 }
 
-@media (prefers-reduced-motion: reduce) {
-  .site-header,
-  .brand-logo,
-  .header-logo-img,
-  .nav-link,
-  .nav-link::after,
-  .mobile-hamburger,
-  .hamburger-bar,
-  .mobile-drawer,
-  .mobile-link {
-    transition: none !important;
-    transition-delay: 0ms !important;
-  }
+/* Reduced motion: applied only when html.reduce-motion is set (see src/config/animations.js) */
+html.reduce-motion .site-header,
+html.reduce-motion .brand-logo,
+html.reduce-motion .header-logo-img,
+html.reduce-motion .nav-link,
+html.reduce-motion .nav-link::after,
+html.reduce-motion .mobile-hamburger,
+html.reduce-motion .hamburger-bar,
+html.reduce-motion .mobile-drawer,
+html.reduce-motion .mobile-link {
+  transition: none !important;
+  transition-delay: 0ms !important;
+}
 
-  .brand-logo:hover .header-logo-img,
-  .brand-logo:active,
-  .nav-link:active,
-  .mobile-hamburger:active {
-    transform: none !important;
-  }
+html.reduce-motion .brand-logo:hover .header-logo-img,
+html.reduce-motion .brand-logo:active,
+html.reduce-motion .nav-link:active,
+html.reduce-motion .mobile-hamburger:active {
+  transform: none !important;
+}
 
-  .mobile-drawer:not(.is-open) {
-    transform: none !important;
-  }
+html.reduce-motion .mobile-drawer:not(.is-open) {
+  transform: none !important;
+}
 
-  .mobile-drawer.is-open .mobile-link {
-    opacity: 1 !important;
-    transform: none !important;
-  }
+html.reduce-motion .mobile-drawer.is-open .mobile-link {
+  opacity: 1 !important;
+  transform: none !important;
 }

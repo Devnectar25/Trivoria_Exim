@@ -194,29 +194,28 @@ html.no-animations .smooth-img {
   will-change: auto !important;
 }
 
-@media (prefers-reduced-motion: reduce) {
-  html,
-  html.has-smooth-scroll {
-    scroll-behavior: auto !important;
-  }
+/* Reduced motion: applied only when html.reduce-motion is set (see src/config/animations.js) */
+html.reduce-motion,
+html.reduce-motion.has-smooth-scroll {
+  scroll-behavior: auto !important;
+}
 
-  .js-anim .route-transition-shell {
-    animation: none !important;
-  }
+html.reduce-motion.js-anim .route-transition-shell {
+  animation: none !important;
+}
 
-  .js-anim [data-reveal],
-  .js-anim [data-reveal]:not(.is-in),
-  .js-anim [data-reveal].is-in,
-  .js-anim [data-reveal="hero"],
-  .js-anim [data-reveal="hero"]:not(.is-in),
-  .js-anim [data-reveal="hero"].is-in,
-  .js-anim .review-card-star-icon,
-  .js-anim .smooth-img,
-  .anim-underline-link::after {
-    opacity: 1 !important;
-    transform: none !important;
-    transition: none !important;
-    animation: none !important;
-    will-change: auto !important;
-  }
+html.reduce-motion.js-anim [data-reveal],
+html.reduce-motion.js-anim [data-reveal]:not(.is-in),
+html.reduce-motion.js-anim [data-reveal].is-in,
+html.reduce-motion.js-anim [data-reveal="hero"],
+html.reduce-motion.js-anim [data-reveal="hero"]:not(.is-in),
+html.reduce-motion.js-anim [data-reveal="hero"].is-in,
+html.reduce-motion.js-anim .review-card-star-icon,
+html.reduce-motion.js-anim .smooth-img,
+html.reduce-motion .anim-underline-link::after {
+  opacity: 1 !important;
+  transform: none !important;
+  transition: none !important;
+  animation: none !important;
+  will-change: auto !important;
 }

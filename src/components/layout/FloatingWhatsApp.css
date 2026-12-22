@@ -590,29 +590,28 @@
   animation-delay: 150ms;
 }
 
-@media (prefers-reduced-motion: reduce) {
-  .chatbot-window,
-  .chatbot-window.is-closing,
-  .chat-message-row,
-  .chip-btn,
-  .typing-dot {
-    animation: none !important;
-    transition: none !important;
-  }
+/* Reduced motion: applied only when html.reduce-motion is set (see src/config/animations.js) */
+html.reduce-motion .chatbot-window,
+html.reduce-motion .chatbot-window.is-closing,
+html.reduce-motion .chat-message-row,
+html.reduce-motion .chip-btn,
+html.reduce-motion .typing-dot {
+  animation: none !important;
+  transition: none !important;
+}
 
-  .floating-btn,
-  .floating-btn .btn-icon,
-  .chatbot-input,
-  .chatbot-send-btn,
-  .chatbot-close-btn {
-    transition: none !important;
-  }
+html.reduce-motion .floating-btn,
+html.reduce-motion .floating-btn .btn-icon,
+html.reduce-motion .chatbot-input,
+html.reduce-motion .chatbot-send-btn,
+html.reduce-motion .chatbot-close-btn {
+  transition: none !important;
+}
 
-  .floating-btn:hover,
-  .floating-btn:active,
-  .floating-btn:hover .btn-icon,
-  .chip-btn:hover,
-  .chatbot-send-btn:hover:not(:disabled) {
-    transform: none !important;
-  }
+html.reduce-motion .floating-btn:hover,
+html.reduce-motion .floating-btn:active,
+html.reduce-motion .floating-btn:hover .btn-icon,
+html.reduce-motion .chip-btn:hover,
+html.reduce-motion .chatbot-send-btn:hover:not(:disabled) {
+  transform: none !important;
 }

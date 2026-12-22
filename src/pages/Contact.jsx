@@ -1,7 +1,7 @@
 import React, { useState, useEffect, useCallback } from 'react';
 import { useLocation } from 'react-router-dom';
 import { content } from '@/data/content.js';
-import { SCROLL_ANIMATIONS_ENABLED } from '@/config/animations.js';
+import { SCROLL_ANIMATIONS_ENABLED, REDUCED_MOTION_QUERY } from '@/config/animations.js';
 import LocationSection from '@/components/home/LocationSection.jsx';
 import './Contact.css';
 
@@ -46,7 +46,7 @@ export default function Contact() {
           const prefersReduced =
             typeof window !== 'undefined' &&
             window.matchMedia &&
-            window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+            window.matchMedia(REDUCED_MOTION_QUERY).matches;
           el.scrollIntoView({
             behavior: SCROLL_ANIMATIONS_ENABLED && !prefersReduced ? 'smooth' : 'auto',
           });

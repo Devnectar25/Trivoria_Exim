@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from 'react';
-import { SCROLL_ANIMATIONS_ENABLED } from '@/config/animations.js';
+import { SCROLL_ANIMATIONS_ENABLED, REDUCED_MOTION_QUERY } from '@/config/animations.js';
 import SmoothImage from '@/components/common/SmoothImage.jsx';
 import './Lightbox.css';
 
@@ -16,7 +16,7 @@ export default function Lightbox({
   const [isClosing, setIsClosing] = useState(false);
 
   useEffect(() => {
-    const mediaQuery = window.matchMedia('(prefers-reduced-motion: reduce)');
+    const mediaQuery = window.matchMedia(REDUCED_MOTION_QUERY);
     setPrefersReducedMotion(mediaQuery.matches);
 
     const handleChange = (e) => setPrefersReducedMotion(e.matches);

@@ -710,20 +710,19 @@
   box-shadow: 0 4px 14px rgba(228, 100, 36, 0.35);
 }
 
-@media (prefers-reduced-motion: reduce) {
-  .carousel-slide-img,
-  .carousel-dot-btn,
-  .why-choose-slide-btn,
-  .why-choose-img,
-  .why-choose-zoom-hint,
-  .carousel-arrow-btn,
-  .founder-img,
-  .checklist-icon,
-  .cert-logo,
-  .founder-card,
-  .cert-tile {
-    transition: none !important;
-    transform: none !important;
-  }
+/* Reduced motion: applied only when html.reduce-motion is set (see src/config/animations.js) */
+html.reduce-motion .carousel-slide-img,
+html.reduce-motion .carousel-dot-btn,
+html.reduce-motion .why-choose-slide-btn,
+html.reduce-motion .why-choose-img,
+html.reduce-motion .why-choose-zoom-hint,
+html.reduce-motion .carousel-arrow-btn,
+html.reduce-motion .founder-img,
+html.reduce-motion .checklist-icon,
+html.reduce-motion .cert-logo,
+html.reduce-motion .founder-card,
+html.reduce-motion .cert-tile {
+  transition: none !important;
+  transform: none !important;
 }
 

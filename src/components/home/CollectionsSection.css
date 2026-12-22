@@ -188,16 +188,15 @@
   min-height: 44px;
 }
 
-@media (prefers-reduced-motion: reduce) {
-  .collections-image,
-  .collection-link,
-  .collection-link .bullet-icon {
-    transition: none !important;
-  }
+/* Reduced motion: applied only when html.reduce-motion is set (see src/config/animations.js) */
+html.reduce-motion .collections-image,
+html.reduce-motion .collection-link,
+html.reduce-motion .collection-link .bullet-icon {
+  transition: none !important;
+}
 
-  .collections-image-link:hover .collections-image,
-  .collection-link:hover,
-  .collection-link:hover .bullet-icon {
-    transform: none !important;
-  }
+html.reduce-motion .collections-image-link:hover .collections-image,
+html.reduce-motion .collection-link:hover,
+html.reduce-motion .collection-link:hover .bullet-icon {
+  transform: none !important;
 }

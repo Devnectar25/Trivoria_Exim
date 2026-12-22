@@ -236,17 +236,17 @@ export const content = {
     address: "A-602, Manraj Enclave, Ganesh Baug Lane, Opp. Gurudwara, Kurla (W), Mumbai – 400070",
     quickLinksLabel: "Quick Links",
     quickLinks: [
-      { label: "Home", path: "/" },
-      { label: "About Us", path: "/about-us" },
-      { label: "Our Products", path: "/our-products" },
-      { label: "Blog", path: "/blog" },
-      { label: "Contact", path: "/contact" }
+      { label: "Home", path: "#" },
+      { label: "About Us", path: "#" },
+      { label: "Our Products", path: "#" },
+      { label: "Blog", path: "#" },
+      { label: "Contact", path: "#" }
     ],
     policiesLabel: "Policies",
     policyLinks: [
-      { label: "Privacy Policy", path: "/privacy-policy" },
-      { label: "Shipping Policy", path: "/shipping-policy" },
-      { label: "Terms & Conditions", path: "/terms-and-conditions" }
+      { label: "Privacy Policy", path: "#" },
+      { label: "Shipping Policy", path: "#" },
+      { label: "Terms & Conditions", path: "#" }
     ],
     contactInfoLabel: "Contact Information",
     whatsappUrl: "https://wa.me/919820176125"

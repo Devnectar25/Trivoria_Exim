@@ -1,10 +1,10 @@
 import React, { useState, useRef, useEffect } from 'react';
-import { Link } from 'react-router-dom';
 import { content } from '@/data/content.js';
 import Lightbox from '@/components/common/Lightbox.jsx';
 import SmoothImage from '@/components/common/SmoothImage.jsx';
 import './TablewareSection.css';
 
+import { REDUCED_MOTION_QUERY } from '@/config/animations.js';
 export default function TablewareSection() {
   const slides = content.images.tableware;
   const [currentIndex, setCurrentIndex] = useState(0);
@@ -51,7 +51,7 @@ export default function TablewareSection() {
 
   // Check prefers-reduced-motion
   useEffect(() => {
-    const mediaQuery = window.matchMedia('(prefers-reduced-motion: reduce)');
+    const mediaQuery = window.matchMedia(REDUCED_MOTION_QUERY);
     setPrefersReducedMotion(mediaQuery.matches);
 
     const handleChange = (e) => setPrefersReducedMotion(e.matches);
@@ -286,9 +286,9 @@ export default function TablewareSection() {
 
         {/* Action Button */}
         <div className="tableware-cta">
-          <Link to="/our-products" className="btn btn-primary tableware-btn">
+          <a href="#" className="btn btn-primary tableware-btn" onClick={(e) => e.preventDefault()}>
             {content.tableware.button}
-          </Link>
+          </a>
         </div>
       </div>
 

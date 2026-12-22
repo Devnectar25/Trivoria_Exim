@@ -268,19 +268,18 @@ h4.article-heading {
   }
 }
 
-@media (prefers-reduced-motion: reduce) {
-  .article-featured-frame,
-  .article-featured-img,
-  .article-figure,
-  .article-img {
-    transition: none !important;
-  }
+/* Reduced motion: applied only when html.reduce-motion is set (see src/config/animations.js) */
+html.reduce-motion .article-featured-frame,
+html.reduce-motion .article-featured-img,
+html.reduce-motion .article-figure,
+html.reduce-motion .article-img {
+  transition: none !important;
+}
 
-  .article-featured-frame:hover,
-  .article-featured-frame:hover .article-featured-img,
-  .article-figure:hover,
-  .article-figure:hover .article-img {
-    transform: none !important;
-  }
+html.reduce-motion .article-featured-frame:hover,
+html.reduce-motion .article-featured-frame:hover .article-featured-img,
+html.reduce-motion .article-figure:hover,
+html.reduce-motion .article-figure:hover .article-img {
+  transform: none !important;
 }
 

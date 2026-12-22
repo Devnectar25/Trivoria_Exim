@@ -210,14 +210,13 @@
   }
 }
 
-@media (prefers-reduced-motion: reduce) {
-  .review-split-card,
-  .review-card-img {
-    transition: none !important;
-  }
+/* Reduced motion: applied only when html.reduce-motion is set (see src/config/animations.js) */
+html.reduce-motion .review-split-card,
+html.reduce-motion .review-card-img {
+  transition: none !important;
+}
 
-  .review-split-card:hover,
-  .review-split-card:hover .review-card-img {
-    transform: none !important;
-  }
+html.reduce-motion .review-split-card:hover,
+html.reduce-motion .review-split-card:hover .review-card-img {
+  transform: none !important;
 }

@@ -1,7 +1,6 @@
 import React, { useState, useEffect, useRef, useCallback } from 'react';
-import { Link } from 'react-router-dom';
 import { content } from '@/data/content.js';
-import { SCROLL_ANIMATIONS_ENABLED } from '@/config/animations.js';
+import { SCROLL_ANIMATIONS_ENABLED, REDUCED_MOTION_QUERY } from '@/config/animations.js';
 import './Hero.css';
 
 // Constant to control whether hero1 loops continuously (true = loops continuously, false = plays once on visit)
@@ -17,7 +16,8 @@ export default function Hero() {
   const introVideo = content.images.heroIntroVideo;
   const imageSlides = content.images.heroSlides || [];
   const SLIDE_INTERVAL_MS = 6000;
-  const WATCHDOG_MS = 1500;
+  // Mobile networks can take a few seconds to start the intro video
+  const WATCHDOG_MS = 4000;
 
   // Background intro state: 0 = intro video (hero1.mp4), 1 = ambient backdrop slide
   const [bgSlide, setBgSlide] = useState(introVideo ? 0 : 1);
@@ -38,7 +38,7 @@ export default function Hero() {
     if (typeof window === 'undefined') return;
 
     const prefersReducedMotion = window.matchMedia
-      ? window.matchMedia('(prefers-reduced-motion: reduce)').matches
+      ? window.matchMedia(REDUCED_MOTION_QUERY).matches
       : false;
     const isDataSaver = !!(navigator.connection && navigator.connection.saveData);
 
@@ -95,6 +95,8 @@ export default function Hero() {
     const canPlay = isOnScreen && isTabVisible;
 
     if (canPlay) {
+      // Required for inline autoplay on iOS / Android
+      vid.muted = true;
       watchdogTimerRef.current = setTimeout(() => {
         if (vid.paused || vid.currentTime === 0) {
           finishIntroToBackdrop();
@@ -125,7 +127,7 @@ export default function Hero() {
 
     const prefersReducedMotion =
       typeof window !== 'undefined' && window.matchMedia
-        ? window.matchMedia('(prefers-reduced-motion: reduce)').matches
+        ? window.matchMedia(REDUCED_MOTION_QUERY).matches
         : false;
 
     if (prefersReducedMotion) return;
@@ -180,7 +182,7 @@ export default function Hero() {
       const prefersReduced =
         typeof window !== 'undefined' &&
         window.matchMedia &&
-        window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        window.matchMedia(REDUCED_MOTION_QUERY).matches;
       aboutEl.scrollIntoView({
         behavior: SCROLL_ANIMATIONS_ENABLED && !prefersReduced ? 'smooth' : 'auto',
       });
@@ -257,7 +259,7 @@ export default function Hero() {
             <p className="hero-subtext">{content.hero.subtext}</p>
 
             <div className="hero-cta-group">
-              <Link to="/contact" className="btn btn-primary hero-btn">
+              <a href="#" className="btn btn-primary hero-btn" onClick={(e) => e.preventDefault()}>
                 <span>{content.hero.button}</span>
                 <svg
                   className="hero-btn-arrow"
@@ -274,11 +276,11 @@ export default function Hero() {
                   <line x1="5" y1="12" x2="19" y2="12" />
                   <polyline points="12 5 19 12 12 19" />
                 </svg>
-              </Link>
+              </a>
 
-              <Link to="/our-products" className="btn hero-btn-secondary">
+              <a href="#" className="btn hero-btn-secondary" onClick={(e) => e.preventDefault()}>
                 Explore Collections
-              </Link>
+              </a>
             </div>
 
             {/* Grounded Export Highlights Strip */}

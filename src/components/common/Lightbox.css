@@ -228,22 +228,21 @@
   border-radius: var(--radius-full);
 }
 
-@media (prefers-reduced-motion: reduce) {
-  .lightbox-backdrop,
-  .lightbox-backdrop.is-closing,
-  .lightbox-modal,
-  .lightbox-modal.is-closing,
-  .lightbox-image-stage {
-    animation: none !important;
-  }
+/* Reduced motion: applied only when html.reduce-motion is set (see src/config/animations.js) */
+html.reduce-motion .lightbox-backdrop,
+html.reduce-motion .lightbox-backdrop.is-closing,
+html.reduce-motion .lightbox-modal,
+html.reduce-motion .lightbox-modal.is-closing,
+html.reduce-motion .lightbox-image-stage {
+  animation: none !important;
+}
 
-  .lightbox-close-btn,
-  .lightbox-arrow {
-    transition: none !important;
-  }
+html.reduce-motion .lightbox-close-btn,
+html.reduce-motion .lightbox-arrow {
+  transition: none !important;
+}
 
-  .lightbox-close-btn:hover,
-  .lightbox-close-btn:active {
-    transform: none !important;
-  }
+html.reduce-motion .lightbox-close-btn:hover,
+html.reduce-motion .lightbox-close-btn:active {
+  transform: none !important;
 }

@@ -202,22 +202,21 @@
   }
 }
 
-@media (prefers-reduced-motion: reduce) {
-  .blog-card,
-  .blog-card-img,
-  .blog-card-rule,
-  .blog-card-title-link,
-  .blog-meta-comment-link,
-  .blog-card-read-more {
-    transition: none !important;
-  }
+/* Reduced motion: applied only when html.reduce-motion is set (see src/config/animations.js) */
+html.reduce-motion .blog-card,
+html.reduce-motion .blog-card-img,
+html.reduce-motion .blog-card-rule,
+html.reduce-motion .blog-card-title-link,
+html.reduce-motion .blog-meta-comment-link,
+html.reduce-motion .blog-card-read-more {
+  transition: none !important;
+}
 
-  .blog-card:hover,
-  .blog-card:active,
-  .blog-card:hover .blog-card-img,
-  .blog-card:hover .blog-card-rule,
-  .blog-card:hover .blog-card-read-more {
-    transform: none !important;
-  }
+html.reduce-motion .blog-card:hover,
+html.reduce-motion .blog-card:active,
+html.reduce-motion .blog-card:hover .blog-card-img,
+html.reduce-motion .blog-card:hover .blog-card-rule,
+html.reduce-motion .blog-card:hover .blog-card-read-more {
+  transform: none !important;
 }
 

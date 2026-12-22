@@ -375,19 +375,18 @@
   }
 }
 
-@media (prefers-reduced-motion: reduce) {
-  .social-icon-btn,
-  .contact-val,
-  .contact-val::after,
-  .quick-link,
-  .quick-link::after {
-    transition: none !important;
-  }
+/* Reduced motion: applied only when html.reduce-motion is set (see src/config/animations.js) */
+html.reduce-motion .social-icon-btn,
+html.reduce-motion .contact-val,
+html.reduce-motion .contact-val::after,
+html.reduce-motion .quick-link,
+html.reduce-motion .quick-link::after {
+  transition: none !important;
+}
 
-  .social-icon-btn:hover,
-  .social-icon-btn:active,
-  .quick-link:hover,
-  .quick-link:active {
-    transform: none !important;
-  }
+html.reduce-motion .social-icon-btn:hover,
+html.reduce-motion .social-icon-btn:active,
+html.reduce-motion .quick-link:hover,
+html.reduce-motion .quick-link:active {
+  transform: none !important;
 }

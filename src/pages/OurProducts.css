@@ -544,7 +544,7 @@
 
 .products-gallery-carousel {
   position: relative;
-  max-width: 1200px;
+  max-width: 1240px;
   margin: 0 auto;
 }
 
@@ -721,36 +721,34 @@
   background-color: var(--color-primary-orange);
 }
 
-@media (prefers-reduced-motion: reduce) {
+/* Reduced motion: applied only when html.reduce-motion is set (see src/config/animations.js) */
+html.reduce-motion .collection-card,
+html.reduce-motion .card-product-img,
+html.reduce-motion .product-chip,
+html.reduce-motion .jump-link-pill,
+html.reduce-motion .gallery-item-btn,
+html.reduce-motion .gallery-slide-img,
+html.reduce-motion .gallery-zoom-badge,
+html.reduce-motion .gallery-arrow-btn {
+  transition: none !important;
+}
 
-  .collection-card,
-  .card-product-img,
-  .product-chip,
-  .jump-link-pill,
-  .gallery-item-btn,
-  .gallery-slide-img,
-  .gallery-zoom-badge,
-  .gallery-arrow-btn {
-    transition: none !important;
-  }
+html.reduce-motion .products-hero-bg,
+html.reduce-motion .collection-card.is-targeted,
+html.reduce-motion .gallery-item-enter,
+html.reduce-motion .gallery-item-enter--prev {
+  animation: none !important;
+}
 
-  .products-hero-bg,
-  .collection-card.is-targeted,
-  .gallery-item-enter,
-  .gallery-item-enter--prev {
-    animation: none !important;
-  }
+html.reduce-motion .products-hero-bg {
+  transform: none !important;
+}
 
-  .products-hero-bg {
-    transform: none !important;
-  }
-
-  .collection-card:hover,
-  .collection-card:hover .card-product-img,
-  .product-chip:hover,
-  .jump-link-pill:hover,
-  .gallery-item-btn:hover,
-  .gallery-item-btn:hover .gallery-slide-img {
-    transform: none !important;
-  }
+html.reduce-motion .collection-card:hover,
+html.reduce-motion .collection-card:hover .card-product-img,
+html.reduce-motion .product-chip:hover,
+html.reduce-motion .jump-link-pill:hover,
+html.reduce-motion .gallery-item-btn:hover,
+html.reduce-motion .gallery-item-btn:hover .gallery-slide-img {
+  transform: none !important;
 }

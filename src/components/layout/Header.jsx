@@ -105,9 +105,9 @@ export default function Header() {
 
         {/* Header Action Button & Mobile Toggle */}
         <div className="header-actions">
-          <Link to="/contact" className="btn btn-primary header-contact-btn">
+          <a href="#" className="btn btn-primary header-contact-btn" onClick={preventNav}>
             {content.navigation.contactButton}
-          </Link>
+          </a>
 
           <button
             type="button"
@@ -161,14 +161,17 @@ export default function Header() {
               </NavLink>
             )
           )}
-          <Link
-            to="/contact"
+          <a
+            href="#"
             tabIndex={menuOpen ? 0 : -1}
             className="btn btn-primary mobile-contact-btn"
-            onClick={closeMenu}
+            onClick={(e) => {
+              preventNav(e);
+              closeMenu();
+            }}
           >
             {content.navigation.contactButton}
-          </Link>
+          </a>
         </nav>
       </div>
     </header>

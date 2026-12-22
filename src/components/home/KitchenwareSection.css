@@ -53,14 +53,13 @@
   transform: translateY(0) scale(0.99);
 }
 
-@media (prefers-reduced-motion: reduce) {
-  .kitchenware-media-frame {
-    transition: none !important;
-  }
+/* Reduced motion: applied only when html.reduce-motion is set (see src/config/animations.js) */
+html.reduce-motion .kitchenware-media-frame {
+  transition: none !important;
+}
 
-  .kitchenware-media-link:hover .kitchenware-media-frame {
-    transform: none !important;
-  }
+html.reduce-motion .kitchenware-media-link:hover .kitchenware-media-frame {
+  transform: none !important;
 }
 
 .kitchenware-video,

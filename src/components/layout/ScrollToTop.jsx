@@ -1,6 +1,6 @@
 import { useEffect } from 'react';
 import { useLocation } from 'react-router-dom';
-import { SCROLL_ANIMATIONS_ENABLED } from '@/config/animations.js';
+import { SCROLL_ANIMATIONS_ENABLED, REDUCED_MOTION_QUERY } from '@/config/animations.js';
 import { useScrollReveal } from '@/hooks/useScrollReveal.js';
 
 export default function ScrollToTop() {
@@ -15,7 +15,7 @@ export default function ScrollToTop() {
           const prefersReduced =
             typeof window !== 'undefined' &&
             window.matchMedia &&
-            window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+            window.matchMedia(REDUCED_MOTION_QUERY).matches;
           element.scrollIntoView({
             behavior: SCROLL_ANIMATIONS_ENABLED && !prefersReduced ? 'smooth' : 'auto',
           });
