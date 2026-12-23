@@ -1,6 +1,6 @@
 import React, { useState, useEffect, useRef, useCallback } from 'react';
 import { content } from '@/data/content.js';
-import { SCROLL_ANIMATIONS_ENABLED, REDUCED_MOTION_QUERY } from '@/config/animations.js';
+import { REDUCED_MOTION_QUERY } from '@/config/animations.js';
 import './Hero.css';
 
 // Constant to control whether hero1 loops continuously (true = loops continuously, false = plays once on visit)
@@ -176,19 +176,6 @@ export default function Hero() {
     finishIntroToBackdrop();
   };
 
-  const handleExploreScroll = () => {
-    const aboutEl = document.getElementById('about');
-    if (aboutEl) {
-      const prefersReduced =
-        typeof window !== 'undefined' &&
-        window.matchMedia &&
-        window.matchMedia(REDUCED_MOTION_QUERY).matches;
-      aboutEl.scrollIntoView({
-        behavior: SCROLL_ANIMATIONS_ENABLED && !prefersReduced ? 'smooth' : 'auto',
-      });
-    }
-  };
-
   const isVideoSlideActive = bgSlide === 0;
   const ambientBackdrop = imageSlides[0];
   const collectionsCount = content.collections?.categories?.length || 11;
@@ -355,30 +342,6 @@ export default function Hero() {
           )}
         </div>
       </div>
-
-      {/* Scroll Down Cue */}
-      <button
-        type="button"
-        className="hero-scroll-cue"
-        onClick={handleExploreScroll}
-        aria-label="Scroll down to explore"
-      >
-        <span className="hero-scroll-cue-label">Explore</span>
-        <svg
-          className="hero-scroll-cue-icon"
-          width="16"
-          height="16"
-          viewBox="0 0 24 24"
-          fill="none"
-          stroke="currentColor"
-          strokeWidth="2.2"
-          strokeLinecap="round"
-          strokeLinejoin="round"
-          aria-hidden="true"
-        >
-          <polyline points="6 9 12 15 18 9" />
-        </svg>
-      </button>
     </section>
   );
 }

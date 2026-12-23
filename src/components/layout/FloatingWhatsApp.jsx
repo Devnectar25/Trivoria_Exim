@@ -236,7 +236,8 @@ export default function FloatingWhatsApp() {
           <button
             type="button"
             className={`floating-btn chatbot-btn ${isOpen && !isClosing ? 'active' : ''}`}
-            onClick={() => (isOpen ? closeChat() : openChat())}
+            // Chatbot disabled for now; restore to: () => (isOpen ? closeChat() : openChat())
+            onClick={(e) => e.preventDefault()}
             aria-label={isOpen && !isClosing ? 'Close chat' : 'Chat'}
             aria-expanded={isOpen && !isClosing}
           >

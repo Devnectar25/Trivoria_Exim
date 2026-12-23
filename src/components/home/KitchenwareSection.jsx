@@ -1,5 +1,4 @@
 import React, { useRef, useEffect, useState } from 'react';
-import { Link } from 'react-router-dom';
 import { content } from '@/data/content.js';
 import SmoothImage from '@/components/common/SmoothImage.jsx';
 import './KitchenwareSection.css';
@@ -73,8 +72,8 @@ export default function KitchenwareSection() {
       <div className="container kitchenware-grid">
         {/* Left Column: Video */}
         <div className="kitchenware-image-wrapper">
-          <Link
-            to="/our-products"
+          <a
+            href="#" onClick={(e) => e.preventDefault()}
             className="kitchenware-media-link"
             aria-label={content.kitchenware.heading}
           >
@@ -117,7 +116,7 @@ export default function KitchenwareSection() {
                 />
               )}
             </div>
-          </Link>
+          </a>
         </div>
 
         {/* Right Column: Copy */}

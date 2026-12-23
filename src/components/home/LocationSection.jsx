@@ -44,9 +44,8 @@ export default function LocationSection() {
             </div>
             <p className="location-card-address">{content.location.address}</p>
             <a
-              href={content.location.mapsUrl}
-              target="_blank"
-              rel="noopener noreferrer"
+              href="#"
+              onClick={(e) => e.preventDefault()}
               className="location-card-btn"
             >
               <svg className="location-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">

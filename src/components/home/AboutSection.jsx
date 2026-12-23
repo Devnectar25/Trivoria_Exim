@@ -1,5 +1,4 @@
 import React from 'react';
-import { Link } from 'react-router-dom';
 import { content } from '@/data/content.js';
 import SmoothImage from '@/components/common/SmoothImage.jsx';
 import './AboutSection.css';
@@ -45,9 +44,9 @@ export default function AboutSection() {
             ))}
           </ul>
 
-          <Link to="/about-us" className="btn btn-primary">
+          <a href="#" onClick={(e) => e.preventDefault()} className="btn btn-primary">
             {content.about.button}
-          </Link>
+          </a>
         </div>
       </div>
     </section>

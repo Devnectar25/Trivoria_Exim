@@ -1,5 +1,4 @@
 import React from 'react';
-import { Link } from 'react-router-dom';
 import { content } from '@/data/content.js';
 import SmoothImage from '@/components/common/SmoothImage.jsx';
 import './CountriesSection.css';
@@ -20,9 +19,10 @@ export default function CountriesSection() {
 
         <div className="countries-grid">
           {content.countries.list.map((country, index) => (
-            <Link
+            <a
               key={index}
-              to="/contact"
+              href="#"
+              onClick={(e) => e.preventDefault()}
               className="country-card"
               aria-label={`Export inquiries for ${country}`}
             >
@@ -40,7 +40,7 @@ export default function CountriesSection() {
                 />
               </div>
               <span className="country-name">{country}</span>
-            </Link>
+            </a>
           ))}
         </div>
       </div>
